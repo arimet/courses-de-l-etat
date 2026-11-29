@@ -1,0 +1,143 @@
+{
+ "date": "2026-11-29",
+ "total": 150,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-115239",
+   "objet": "fourniture de plomb",
+   "nomacheteur": "ETBT du Château de Versailles",
+   "code_departement": [
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Métallerie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115239",
+   "pourquoi": "Versailles s'offre une cure de plomb."
+  },
+  {
+   "idweb": "26-115357",
+   "objet": "Fourniture de buanderies de campagne 500 hommes et de leurs prestations associées",
+   "nomacheteur": "PFC RBT",
+   "code_departement": [
+    "78",
+    "42",
+    "13",
+    "91"
+   ],
+   "descripteur_libelle": [
+    "Blanchisserie (matériel)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115357",
+   "pourquoi": "L'armée déploie ses laveries de campagne."
+  },
+  {
+   "idweb": "26-115122",
+   "objet": "26104-S PRESTATIONS DE DEVELOPPEMENT D'UN OUTIL DE SAISIE DANS LE CADRE DU SUIVI MENSUEL EOS DES ELASMOBRANCHES POUR LE COMPTE DU MNHN",
+   "nomacheteur": "Museum National d'Histoire Naturelle",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Informatique (prestations de services)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115122",
+   "pourquoi": "Le Muséum traque l'élasmobranche chaque mois."
+  },
+  {
+   "idweb": "26-115220",
+   "objet": "26DSP08-CONTRAT DE CONCESSION ET DE DELEGATION DE SERVICE PUBLIC D'INVESTISSEMENT ET D'EXPLOITATION POUR LA DESSERTE MARITIME DES ÎLES D'OR : PORQUEROLLES, PORT-CROS ET LE LEVANT",
+   "nomacheteur": "METROPOLE TOULON PROVENCE MEDITERRANEE",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Délégation de service public"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115220",
+   "pourquoi": "Les îles d'Or ont leur ligne régulière."
+  },
+  {
+   "idweb": "26-115414",
+   "objet": "COMMUNE DE MARTIGUES - LIVRES DE NOEL OFFERTS A DESTINATION DES ECOLES MATERNELLES ET DE LA PETITE ENFANCE - LIVRES SCOLAIRES ET PARA SCOLAIRES A DESTINATION DES ECOLES",
+   "nomacheteur": "COMMUNE DE MARTIGUES",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Livres"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115414",
+   "pourquoi": "Martigues : le Père Noël passe par l'école."
+  },
+  {
+   "idweb": "26-115393",
+   "objet": "Concession du golf de Lann Rohou dit golf de Brest Iroise",
+   "nomacheteur": "Chambre de commerce et d'industrie Finistère",
+   "code_departement": [
+    "29",
+    "56"
+   ],
+   "descripteur_libelle": [
+    "Equipement sportif"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115393",
+   "pourquoi": "Brest Iroise : le green en délégation."
+  },
+  {
+   "idweb": "26-115230",
+   "objet": "Réalisation du magazine touristique \"Effervescence\" pour la communauté d'agglomération Troyes Champagne Métropole-.",
+   "nomacheteur": "Troyes Champagne Metropole",
+   "code_departement": [
+    "10"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115230",
+   "pourquoi": "Troyes Champagne lance son mag Effervescence."
+  },
+  {
+   "idweb": "26-115206",
+   "objet": "maintenance des installations mécaniques, électromécaniques, électriques et informatiques des fontaines",
+   "nomacheteur": "ETBT du Château de Versailles",
+   "code_departement": [
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Maintenance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115206",
+   "pourquoi": "Versailles : même les fontaines sont connectées."
+  },
+  {
+   "idweb": "26-115166",
+   "objet": "\"ECOPARC DIJON BOURGOGNE\" : REALISATION D’UNE FOUILLE ARCHEOLOGIQUE PREVENTIVE - Lieu-Dit « Marche-Maille » - Quetigny (21800)",
+   "nomacheteur": "SPLAAD",
+   "code_departement": [
+    "21"
+   ],
+   "descripteur_libelle": [
+    "Fouille archéologique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115166",
+   "pourquoi": "Dijon : fouille archéologique avant l'éco-parc."
+  },
+  {
+   "idweb": "26-115287",
+   "objet": "TRAITEMENT DES INFORMATIONS, MISE EN PAGE, IMPRESSION, CONDITIONNEMENT ET ACHEMINEMENT DES DOCUMENTS DES PUBLICITES DE COLLECTES (AFFICHES ET FLYERS) DES ETABLISSEMENTS DE METROPOLE DE L’EFS",
+   "nomacheteur": "ETABLISSEMENT FRANCAIS DU SANG",
+   "code_departement": [
+    "93"
+   ],
+   "descripteur_libelle": [
+    "Impression",
+    "Conditionnement",
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115287",
+   "pourquoi": "Don du sang : l'EFS imprime sa pub."
+  }
+ ]
+}
