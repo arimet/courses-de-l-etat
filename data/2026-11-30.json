@@ -1,0 +1,150 @@
+{
+ "date": "2026-11-30",
+ "total": 141,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-115696",
+   "objet": "Fêtes de Jeanne d'Arc 2027 - Mission d'Assistance à la Maîtrise d'Ouvrage (AMO) concernant les spécificités techniques des manifestations, la coordination des cérémonies protocolaires et des hommages",
+   "nomacheteur": "Ville d'Orléans",
+   "code_departement": [
+    "45"
+   ],
+   "descripteur_libelle": [
+    "Assistance technique",
+    "Prestations de services",
+    "Assistance à maîtrise d'ouvrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115696",
+   "pourquoi": "Jeanne d'Arc 2027 : le rétroplanning démarre."
+  },
+  {
+   "idweb": "26-115746",
+   "objet": "Le contrat porte sur les prestations suivantes : Insecticide Pour Cereale En Stockage",
+   "nomacheteur": "Grand Port Maritime De La Reunion",
+   "code_departement": [
+    "974"
+   ],
+   "descripteur_libelle": [
+    "Produits de l'agriculture"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115746",
+   "pourquoi": "Un port qui achète de l'insecticide à grain."
+  },
+  {
+   "idweb": "26-116019",
+   "objet": "Réalisation d’une maquette d’éolienne flottante pour le compte de l’Ecole Centrale de Nantes",
+   "nomacheteur": "ECOLE CENTRALE DE NANTES",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116019",
+   "pourquoi": "Une maquette d'éolienne flottante pour grands ingénieurs."
+  },
+  {
+   "idweb": "26-115778",
+   "objet": "Arrachage de plantes exotiques invasives sur les canaux de Bretagne et leurs annexes hydrauliques - 2027-2030",
+   "nomacheteur": "Région Bretagne",
+   "code_departement": [
+    "35"
+   ],
+   "descripteur_libelle": [
+    "Barrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115778",
+   "pourquoi": "Trois ans de désherbage sur les canaux bretons."
+  },
+  {
+   "idweb": "26-115659",
+   "objet": "Travaux de reprise de concessions ou sépultures échues ou abandonnées dans le cimetière de Montesson",
+   "nomacheteur": "Commune de Montesson",
+   "code_departement": [
+    "78",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Cimetière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115659",
+   "pourquoi": "Le cimetière reprend ses concessions abandonnées."
+  },
+  {
+   "idweb": "26-115895",
+   "objet": "Extension section des Carapattes sur terrasse existante",
+   "nomacheteur": "GCS CRECHE INTERHOSPITALIERE",
+   "code_departement": [
+    "89",
+    "58",
+    "21",
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Charpente",
+    "Electricité (travaux)",
+    "Peinture (travaux)",
+    "Revêtements de sols",
+    "Couverture"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115895",
+   "pourquoi": "Les Carapattes s'agrandissent sur la terrasse."
+  },
+  {
+   "idweb": "26-115695",
+   "objet": "Mission de maîtrise d'oeuvre pour la réhabilitation de l'hôtel restaurant \"Le Brasil\" en maison médicale",
+   "nomacheteur": "Mairie De Villepinte",
+   "code_departement": [
+    "93"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115695",
+   "pourquoi": "Le Brasil devient maison médicale, exit la caïpirinha."
+  },
+  {
+   "idweb": "26-115861",
+   "objet": "Rehabilitation De Huit Salles De Classe Modulaires A L'Ecole Elementaire Sada 4 Apres Le Cyclone Chido",
+   "nomacheteur": "Mairie De Sada",
+   "code_departement": [
+    "976"
+   ],
+   "descripteur_libelle": [
+    "Bâtiments modulaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115861",
+   "pourquoi": "Réhabilitation de classes modulaires post-cyclone Chido."
+  },
+  {
+   "idweb": "26-115727",
+   "objet": "Marcq-en-Barœul - Réparation du pont Bailey",
+   "nomacheteur": "Métropole européenne de Lille",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Ouvrage d'art",
+    "Ouvrage métallique",
+    "Génie civil"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115727",
+   "pourquoi": "Réparation d'un pont Bailey, héritage militaire."
+  },
+  {
+   "idweb": "26-115816",
+   "objet": "Conception et mise en oeuvre d'un dispositif d'accompagnement \"bien vivre ensemble en entreprise\"",
+   "nomacheteur": "Brest en vue",
+   "code_departement": [
+    "29"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Formation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115816",
+   "pourquoi": "Coaching 'bien vivre ensemble' pour entreprises brestoises."
+  }
+ ]
+}
