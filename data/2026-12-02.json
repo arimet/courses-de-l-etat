@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-02",
+ "total": 152,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-115963",
+   "objet": "Logistique des oeuvres d'art dans le cadre de l'exposition \" Tout sauf mon secret. Hélène Delprat et la collection du Centre Pompidou \"",
+   "nomacheteur": "Centre Pompidou-Metz",
+   "code_departement": [
+    "57"
+   ],
+   "descripteur_libelle": [
+    "Transport",
+    "Manutention",
+    "Oeuvre d'art"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115963"
+  },
+  {
+   "idweb": "26-115916",
+   "objet": "Fourniture et livraison des denrées alimentaires pour les animaux du parc zoologique de Maubeuge",
+   "nomacheteur": "Ville de Maubeuge",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Aliments pour animaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115916"
+  },
+  {
+   "idweb": "26-116106",
+   "objet": "Programmation et organisation de concerts et d'un festival de musiques actuelles pour la communauté d'agglomération Territoires vendômois",
+   "nomacheteur": "Communauté d'agglomération Territoires vendômois",
+   "code_departement": [
+    "41"
+   ],
+   "descripteur_libelle": [
+    "Délégation de service public",
+    "Prestations de services",
+    "Evénementiel"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116106"
+  },
+  {
+   "idweb": "26-116300",
+   "objet": "MI-SGAMI69-DI-2026-039 : Marché Public Global de Performance (MPGP) portant sur la réhabilitation énergétique de la caserne Brenier à Bourgoin-Jallieu (38).",
+   "nomacheteur": "SGAMI SUD-EST",
+   "code_departement": [
+    "69",
+    "38",
+    "1",
+    "42",
+    "26",
+    "5",
+    "7",
+    "73"
+   ],
+   "descripteur_libelle": [
+    "Maintenance",
+    "Ingénierie",
+    "Amiante (désamiantage)",
+    "Chauffage (exploitation, entretien)",
+    "Chauffage (travaux)",
+    "Ventilation",
+    "Climatisation",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116300"
+  },
+  {
+   "idweb": "26-116280",
+   "objet": "Avis de marché : Système d'Acquisition Dynamique (SAD) Prestation de Gardiennage et de Sécurité pour les services et établissements publics de l'Etat en région Centre-Val de Loire",
+   "nomacheteur": "SGAR PFRA",
+   "code_departement": [
+    "45",
+    "18",
+    "28",
+    "36",
+    "37",
+    "41"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage",
+    "Télésurveillance",
+    "Maintenance",
+    "Sécurité incendie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116280"
+  },
+  {
+   "idweb": "26-116053",
+   "objet": "Dématérialisation des titres restaurant",
+   "nomacheteur": "TISSEO INGENIERIE",
+   "code_departement": [
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Titres restaurant"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116053"
+  },
+  {
+   "idweb": "26-116179",
+   "objet": "FOURNITURE ET LIVRAISON DE PRODUITS DE TRAITEMENT",
+   "nomacheteur": "RESE de la Charente-Maritime",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Produits chimiques"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116179"
+  },
+  {
+   "idweb": "26-116034",
+   "objet": "Organisation de séjours d'été pour adolescents",
+   "nomacheteur": "Ville de La Garenne-Colombes",
+   "code_departement": [
+    "92",
+    "75",
+    "77",
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Prestation hotelière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116034"
+  },
+  {
+   "idweb": "26-116303",
+   "objet": "MODIFICATION CONVOYEUR AERIEN - LAVAGE, SECHAGE ET FINITION",
+   "nomacheteur": "GCS SANTALYS",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Blanchisserie (matériel)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116303"
+  },
+  {
+   "idweb": "26-115902",
+   "objet": "ACQUISITION ET ROTATION D'UNE SOURCE A RAYONS X",
+   "nomacheteur": "Museum National d'Histoire Naturelle",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés",
+    "Numérisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115902"
+  }
+ ]
+}
