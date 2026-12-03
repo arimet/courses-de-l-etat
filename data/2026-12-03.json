@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-03",
+ "total": 205,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-116652",
+   "objet": "Ramassage et évacuation de cadavres d’animaux sur routes nationales",
+   "nomacheteur": "Région Réunion",
+   "code_departement": [
+    "974"
+   ],
+   "descripteur_libelle": [
+    "Animaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116652",
+   "pourquoi": "Les éboueurs de la faune écrasée."
+  },
+  {
+   "idweb": "26-116362",
+   "objet": "Prestations de conduite de véhicules radars Zone Ouest",
+   "nomacheteur": "SAILMI",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Radar"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116362",
+   "pourquoi": "Au volant des radars, l'État sous-traite."
+  },
+  {
+   "idweb": "26-116358",
+   "objet": "MISE EN ŒUVRE DES MISSIONS DE SURVEILLANCE ENTOMOLOGIQUE D’INTERVENTION, DE PROSPECTION, DE TRAITEMENT DES MOUSTIQUES A L'ARS MARTINIQUEQUE",
+   "nomacheteur": "ARS MARTINIQUE",
+   "code_departement": [
+    "972"
+   ],
+   "descripteur_libelle": [
+    "Sanitaire",
+    "Laboratoire (matériel)",
+    "Dératisation, désinsectisation",
+    "Analyses médicales, biologiques"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116358",
+   "pourquoi": "Brigade anti-moustique : mission piqûre interdite."
+  },
+  {
+   "idweb": "26-116789",
+   "objet": "Entretien et carénage 2027 du navire « JEANNE BARRET» des Affaires Maritimes",
+   "nomacheteur": "Armement des Phares et Balises",
+   "code_departement": [
+    "50",
+    "14",
+    "76",
+    "80",
+    "62",
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Maintenance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116789",
+   "pourquoi": "Le navire Jeanne Barret au spa."
+  },
+  {
+   "idweb": "26-116990",
+   "objet": "Marché de prestations de services projet TELCOAST à Madagascar : recrutement et gestion administrative de personnels scientifiques et organisation logistique de missions scientifiques marines",
+   "nomacheteur": "INSTITUT DE RECHERCHE DEVELOPPEMENT",
+   "code_departement": [
+    "13",
+    "974",
+    "75",
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116990",
+   "pourquoi": "Embarquer des scientifiques pour Madagascar."
+  },
+  {
+   "idweb": "26-117107",
+   "objet": "Relance lots n°1 et n°3 : Réalisation d'un kiosque à musique au Jardin des Plantes",
+   "nomacheteur": "Mairie d'Avranches",
+   "code_departement": [
+    "50",
+    "14",
+    "61",
+    "35"
+   ],
+   "descripteur_libelle": [
+    "Maçonnerie",
+    "Electricité (travaux)",
+    "Charpente"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117107",
+   "pourquoi": "Un kiosque à musique pour les plantes."
+  },
+  {
+   "idweb": "26-116752",
+   "objet": "gilet_modulaire",
+   "nomacheteur": "MINISTERE DE L'INTERIEUR BAM",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Armement",
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116752",
+   "pourquoi": "Gilets modulaires pour flics du futur."
+  },
+  {
+   "idweb": "26-116428",
+   "objet": "Entretien des mouillages de la réserve naturelle de Saint-Barthélemy",
+   "nomacheteur": "Agence de l'Environnement de Saint-Barthélemy",
+   "code_departement": [
+    "977"
+   ],
+   "descripteur_libelle": [
+    "Matériel de sécurité"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116428",
+   "pourquoi": "Entretenir les mouillages, pas les bateaux."
+  },
+  {
+   "idweb": "26-116532",
+   "objet": "Acquisition d’un VIM 30 P 2.5 pour le Service de Sauvetage et de Lutte contre les Incendies des Aéronefs (SSLIA) de l’Aéroport Rémy de Haenen",
+   "nomacheteur": "Collectivité de Saint Barthélemy (977)",
+   "code_departement": [
+    "977"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (acquisition)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116532",
+   "pourquoi": "Un camion de pompier XXL pour Saint-Barth."
+  },
+  {
+   "idweb": "26-116775",
+   "objet": "Mise en œuvre et suivi du prix littéraire des lycéens de la Région Île-de-France pour les années scolaires 2027/2028 à 2029/2030",
+   "nomacheteur": "Région Ile de France",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Livres",
+    "Evénementiel"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-116775",
+   "pourquoi": "Des lycéens juges, l'État organise."
+  }
+ ]
+}
