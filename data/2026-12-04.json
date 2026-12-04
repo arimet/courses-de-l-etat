@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-04",
+ "total": 268,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-117862",
+   "objet": "Missions de contrôleur technique, de coordonnateur SPS et de coordinateur OPC dans le cadre de l'opération de construction d'un bâtiment expérimental porcin",
+   "nomacheteur": "INSTITUT NATIONAL DE LA RECHERCHE POUR L'AGRICULTURE, L'ALIMENTATION ET L'ENVIRONNEMENT (INRAE)",
+   "code_departement": [
+    "35"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117862",
+   "pourquoi": "Des cochons cobayes pour la science."
+  },
+  {
+   "idweb": "26-117818",
+   "objet": "Conception, adaptation, production et représentations de spectacles équestres autour de Guillaume le Conquérant et de l'épopée normande - Saison estivale 2027 - Haras national du Pin",
+   "nomacheteur": "Haras National du Pin",
+   "code_departement": [
+    "61"
+   ],
+   "descripteur_libelle": [
+    "Spectacle"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117818",
+   "pourquoi": "Guillaume le Conquérant fait du cheval."
+  },
+  {
+   "idweb": "26-117860",
+   "objet": "Conception, production et coordination d'un dîner de levée de fonds au château de Chambord",
+   "nomacheteur": "Domaine national de Chambord",
+   "code_departement": [
+    "41"
+   ],
+   "descripteur_libelle": [
+    "Evénementiel"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117860",
+   "pourquoi": "Un dîner de gala pour sauver Chambord."
+  },
+  {
+   "idweb": "26-117118",
+   "objet": "AMO pour la conception et la construction d'un navire roulier à passagers destiné à desservir Belle-Ile depuis le port de Quiberon",
+   "nomacheteur": "Région Bretagne",
+   "code_departement": [
+    "56"
+   ],
+   "descripteur_libelle": [
+    "Assistance à maîtrise d'ouvrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117118",
+   "pourquoi": "La Région s'offre un ferry pour Belle-Île."
+  },
+  {
+   "idweb": "26-117593",
+   "objet": "Construction De 22 Terrains De Petanque",
+   "nomacheteur": "Ville de Fontaine",
+   "code_departement": [
+    "38"
+   ],
+   "descripteur_libelle": [
+    "Terrain de sport"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117593",
+   "pourquoi": "Vingt-deux boulodromes, la pétanque en force."
+  },
+  {
+   "idweb": "26-117193",
+   "objet": "26N0610. Achat de produits d'épicerie et de chocolat pour les sections boulangerie/pâtisserie du CFA Métropole Nice Côte d'Azur.",
+   "nomacheteur": "METROPOLE NICE CÔTE D'AZUR",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Produits de l'agriculture"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117193",
+   "pourquoi": "Du chocolat pour futurs Meilleurs Ouvriers."
+  },
+  {
+   "idweb": "26-117812",
+   "objet": "17-ROCH-PONT-TRANSBORDEUR-Instrumentation et sondages pour vérification stabilité quai Echillais",
+   "nomacheteur": "DRAC Nouvelle-Aquitaine",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Sondage (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117812",
+   "pourquoi": "Le pont transbordeur passe à la loupe."
+  },
+  {
+   "idweb": "26-117222",
+   "objet": "Fourrière",
+   "nomacheteur": "Ville de la Seyne sur Mer",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Fourrière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117222",
+   "pourquoi": "La fourrière : l'hôtel des voitures perdues."
+  },
+  {
+   "idweb": "26-117069",
+   "objet": "Marché de conception et d'exploitation de questionnaires digitaux relatifs aux savoir-être professionnels",
+   "nomacheteur": "FRANCE TRAVAIL - DG",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117069",
+   "pourquoi": "Mesurer le savoir-être, nouvelle science RH."
+  },
+  {
+   "idweb": "26-117479",
+   "objet": "Édition du catalogue raisonné des sculptures du Moyen Age du Musée des Beaux-Arts de Lyon",
+   "nomacheteur": "Ville de Lyon",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Edition",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117479",
+   "pourquoi": "Le Moyen Âge sort en livre d'art."
+  }
+ ]
+}
