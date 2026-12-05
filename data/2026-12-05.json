@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-05",
+ "total": 69,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-117357",
+   "objet": "CONTRAT DE CONCESSION RELATIF À L’EXPLOITATION DE LA BOUTIQUE OFFICIELLE DE VENTE DE PRODUITS LABELLISÉS « CANNES »",
+   "nomacheteur": "Palais des Festivals et des Congrès de Cannes (06)",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Objet publicitaire",
+    "Prestations de services",
+    "Habillement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117357",
+   "pourquoi": "Cannes officialise sa boutique de souvenirs."
+  },
+  {
+   "idweb": "26-117336",
+   "objet": "Concession de Service Public pour la gestion et l'exploitation des multi-accueils « Les P'tits Mousses » et « Les Pitchounets » d'Auriol",
+   "nomacheteur": "Commune d'Auriol",
+   "code_departement": [
+    "13",
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Délégation de service public"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117336",
+   "pourquoi": "Crèches 'P'tits Mousses' et 'Pitchounets' : embarquement immédiat."
+  },
+  {
+   "idweb": "26-117382",
+   "objet": "MARCHÉ RELATIF À LA FOURNITURE, À L'INSTALLATION, À L'EXPLOITATION ET AU DÉMONTAGE D'UN BASSIN TEMPORAIRE AUTONOME SEMI-ENTERRÉ ET DE SES ÉQUIPEMENTS ANNEXES",
+   "nomacheteur": "Fédération Française de Natation",
+   "code_departement": [
+    "92",
+    "1",
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Piscine"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117382",
+   "pourquoi": "La fédé natation se paye une piscine pop-up."
+  },
+  {
+   "idweb": "26-117277",
+   "objet": "gilet_modulaire",
+   "nomacheteur": "MINISTERE DE L'INTERIEUR BAM",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Armement",
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117277",
+   "pourquoi": "L'Intérieur commande un 'gilet_modulaire' (sans majuscule)."
+  },
+  {
+   "idweb": "26-117294",
+   "objet": "Appui à la mise en place de mesures de protection pour les gestionnaires d'aires protégées",
+   "nomacheteur": "Office français de la biodiversité",
+   "code_departement": [
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117294",
+   "pourquoi": "Des bodyguards pour les gardiens de la nature."
+  },
+  {
+   "idweb": "26-117378",
+   "objet": "Prestations de service de gardiennage, vidéosurveillance / télésurveillance et alarme anti-intrusion dans les bâtiments et sur le site de l’ancien CHU Nord d’Amiens, ainsi que des prestations d’alarme",
+   "nomacheteur": "SPL Vallée idéale développement",
+   "code_departement": [
+    "80"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage",
+    "Télésurveillance",
+    "Alarme",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117378",
+   "pourquoi": "Gardiennage d'un CHU fantôme à Amiens."
+  },
+  {
+   "idweb": "26-117933",
+   "objet": "Travaux de création d’un stationnement, extension du cimetière et mise en accessibilité du cimetière existant sur la commune de Ruesnes",
+   "nomacheteur": "Mairie de Ruesnes",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Cimetière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117933",
+   "pourquoi": "Parking et cimetière réunis dans un seul marché."
+  },
+  {
+   "idweb": "26-117318",
+   "objet": "FOURNITURE ET LIVRAISON DE PAINS, VIENNOISERIES ET PRODUITS DE BOULANGERIE POUR LES BESOINS DE LA VILLE DE DECINES-CHARPIEU",
+   "nomacheteur": "Ville de Décines-Charpieu",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117318",
+   "pourquoi": "La ville commande pains et viennoiseries."
+  },
+  {
+   "idweb": "26-117250",
+   "objet": "THONON-LES-BAINS - Construction du Collège du Lac Noir - Mission Ordonnancement, Pilotage, Coordination - Relance",
+   "nomacheteur": "Département de la Haute-Savoie",
+   "code_departement": [
+    "74"
+   ],
+   "descripteur_libelle": [
+    "Mission d'ordonnancement, pilotage, coordination (OPC)",
+    "Bâtiment",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117250",
+   "pourquoi": "Construction du collège 'Lac Noir' : relance magique."
+  },
+  {
+   "idweb": "26-117418",
+   "objet": "Réalisation de prestations de conseil stratégique média et achats média, la réalisation de plans média et achat d’espaces publicitaires.",
+   "nomacheteur": "CNSA ( Caisse de solidarité pour l'autonomie)",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117418",
+   "pourquoi": "La Caisse autonomie s'offre une campagne pub."
+  }
+ ]
+}
