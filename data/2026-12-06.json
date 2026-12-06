@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-06",
+ "total": 159,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-117748",
+   "objet": "26V0867. Achat de viandes de porc labellisé",
+   "nomacheteur": "VILLE DE NICE",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117748",
+   "pourquoi": "La mairie fait son marché chez le charcutier."
+  },
+  {
+   "idweb": "26-117512",
+   "objet": "Prestation de gestion et d'exploitation de déchèteries mobiles sur le territoire de Grenoble Alpes Métropole",
+   "nomacheteur": "GRENOBLE ALPES METROPOLE",
+   "code_departement": [
+    "38"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Déchetterie (exploitation)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117512",
+   "pourquoi": "Des déchetteries qui font le tour du quartier."
+  },
+  {
+   "idweb": "26-117518",
+   "objet": "Réalisation quotidienne d'un panorama de presse politique numérique et d'une veille audiovisuelle",
+   "nomacheteur": "Région Grand Est",
+   "code_departement": [
+    "67",
+    "57",
+    "51"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117518",
+   "pourquoi": "La Région mate la télé pour vous."
+  },
+  {
+   "idweb": "26-117610",
+   "objet": "Pose et dépose d'affiches sur les abribus d'Auvergne-Rhône-Alpes et prestations associées",
+   "nomacheteur": "Conseil régional Auvergne-Rhône-Alpes",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Abris",
+    "Mobilier urbain"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117610",
+   "pourquoi": "L'affichage sauvage, version officielle et payée."
+  },
+  {
+   "idweb": "26-117871",
+   "objet": "Accord-cadre à bons de commande pour la fourniture de matériels informatiques et services de maintenance, ainsi que fourniture de logiciels, licences, abonnements et services informatiques associés.",
+   "nomacheteur": "Haras National du Pin",
+   "code_departement": [
+    "61"
+   ],
+   "descripteur_libelle": [
+    "Informatique (matériel)",
+    "Informatique (prestations de services)",
+    "Informatique (assistance)",
+    "Informatique (maintenance serveurs et réseaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117871",
+   "pourquoi": "Le Haras national s'équipe en souris (sans foin)."
+  },
+  {
+   "idweb": "26-117781",
+   "objet": "Fourniture de denrées alimentaires",
+   "nomacheteur": "Service Départemental d'Incendie et de Secours du Var (SDIS du Var)",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117781",
+   "pourquoi": "Les pompiers font le plein de calories."
+  },
+  {
+   "idweb": "26-117656",
+   "objet": "Fourniture de chèques d'accompagnement personnalisé (CAP)",
+   "nomacheteur": "Mairie de Champigny-sur-Marne",
+   "code_departement": [
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Imprimés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117656",
+   "pourquoi": "Des chèques sur mesure pour coups de pouce."
+  },
+  {
+   "idweb": "26-117895",
+   "objet": "GESTION D'UNE CRECHE FAMILIALE DEPARTEMENTALE POUR LE DEPARTEMENT DE LOIRE-ATLANTIQUE",
+   "nomacheteur": "Conseil départemental Loire Atlantique",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117895",
+   "pourquoi": "Le Département gère les nounous à domicile."
+  },
+  {
+   "idweb": "26-117762",
+   "objet": "FOURNITURE DE SOLUTIONS D'ADDITIVATION POUR MOTEURS DIESEL",
+   "nomacheteur": "Bordeaux Métropole",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Carburant, hydrocarbure",
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117762",
+   "pourquoi": "Bordeaux Métropole dope ses moteurs diesel."
+  },
+  {
+   "idweb": "26-117906",
+   "objet": "ACHAT DE QUATRE VEHICULES D'OCCASION TYPE CITADINE ELECTRIQUES POUR LA VILLE DE PANTIN",
+   "nomacheteur": "Ville de Pantin",
+   "code_departement": [
+    "93"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (acquisition)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117906",
+   "pourquoi": "Pantin s'offre quatre électriques d'occasion."
+  }
+ ]
+}
