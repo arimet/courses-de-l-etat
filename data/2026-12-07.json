@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-07",
+ "total": 128,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-118199",
+   "objet": "REMPLACEMENT DES MENUISERIES EXTÉRIEURES DE L'HÔTEL DE VILLE",
+   "nomacheteur": "MAIRIE DE GARCHES",
+   "code_departement": [
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Menuiserie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118199",
+   "pourquoi": "L'orgue de la cathédrale met ses volets."
+  },
+  {
+   "idweb": "26-118181",
+   "objet": "Recensement d'oiseaux incluant des relevés ornithologiques de différents types et à différentes saisons ainsi que la rédaction d'un rapport",
+   "nomacheteur": "Parc Naturel Régional des Boucles de la Seine Normande",
+   "code_departement": [
+    "76"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118181",
+   "pourquoi": "Compter les oiseaux, le nouveau recensement national."
+  },
+  {
+   "idweb": "26-118215",
+   "objet": "Achat de matériel pour le golf de Belle Dune",
+   "nomacheteur": "Régie Destination Baie de Somme",
+   "code_departement": [
+    "80"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118215",
+   "pourquoi": "La baie de Somme s'offre un green."
+  },
+  {
+   "idweb": "26-118187",
+   "objet": "Reprofilage fonds de bacs à graviers du circuit Bugatti",
+   "nomacheteur": "Syndicat Mixte des 24 Heures du Mans",
+   "code_departement": [
+    "72"
+   ],
+   "descripteur_libelle": [
+    "Terrassement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118187",
+   "pourquoi": "Le circuit Bugatti ratisse ses bacs à gravier."
+  },
+  {
+   "idweb": "26-118201",
+   "objet": "Création de refuges \"canicule\" dans des bâtiments scolaires et de la petite enfance de la Ville de Thiais.",
+   "nomacheteur": "Mairie de Thiais",
+   "code_departement": [
+    "94",
+    "91",
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Climatisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118201",
+   "pourquoi": "Des refuges \"canicule\" poussent dans les écoles."
+  },
+  {
+   "idweb": "26-118354",
+   "objet": "Fourniture, livraison et mise en service d'un véhicule 100% électrique didactisé et entièrement équipé à des fins pédagogiques pour la formation aux métiers de la maintenance des véhicules",
+   "nomacheteur": "LYCEE PROFESSIONNEL SIMONE WEIL",
+   "code_departement": [
+    "69",
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (acquisition)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118354",
+   "pourquoi": "Une voiture électrique didactique pour casser sans risque."
+  },
+  {
+   "idweb": "26-117986",
+   "objet": "Réhabilitation du chalet du Clos de l ’Ours situé à CHAMONIX (74 400)",
+   "nomacheteur": "CNRS DELEGATION ALPES",
+   "code_departement": [
+    "1",
+    "38",
+    "39",
+    "69",
+    "73",
+    "74"
+   ],
+   "descripteur_libelle": [
+    "Charpente",
+    "Démolition",
+    "Electricité (travaux)",
+    "Maçonnerie",
+    "Menuiserie",
+    "Plomberie (travaux)",
+    "Plâtrerie",
+    "Serrurerie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117986",
+   "pourquoi": "Le chalet de l'Ours sort de sa tanière."
+  },
+  {
+   "idweb": "26-118365",
+   "objet": "prestations de service dans le cadre de l'organisation de la cérémonie des vœux 2027",
+   "nomacheteur": "Ville de Rivière Salée (972)",
+   "code_departement": [
+    "972"
+   ],
+   "descripteur_libelle": [
+    "Evénementiel",
+    "Denrées alimentaires",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118365",
+   "pourquoi": "Les vœux 2027 : la mairie réserve la salle."
+  },
+  {
+   "idweb": "26-118372",
+   "objet": "Permittage pour l'implantation de 170 sondages magnétotelluriques (Mt) et dispositif Csem- île de la réunion",
+   "nomacheteur": "Bureau de Recherche en Géologie Minière (Brgm)",
+   "code_departement": [
+    "974",
+    "45"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118372",
+   "pourquoi": "Le volcan réunionnais passe à l'électrocardiogramme."
+  },
+  {
+   "idweb": "26-117939",
+   "objet": "Fabrication et installation de la nouvelle signalétique trilingue (français, créole et anglais) de la Cité du Volcan",
+   "nomacheteur": "Région Réunion",
+   "code_departement": [
+    "974"
+   ],
+   "descripteur_libelle": [
+    "Signalétique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117939",
+   "pourquoi": "Le volcan s'affiche en français, créole et anglais."
+  }
+ ]
+}
