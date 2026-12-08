@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-08",
+ "total": 205,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-118853",
+   "objet": "prestation de tissage respectant le savoir-faire artisanal de la tapisserie d'Aubusson reconnu par l'UNESCO - \"Le secret de la Fukaï\" extraite de \"Nausicaä de la Vallée du Vent\" (H.Miyazaki)",
+   "nomacheteur": "Syndicat Mixte Cité de la Tapisserie",
+   "code_departement": [
+    "23"
+   ],
+   "descripteur_libelle": [
+    "Textile"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118853",
+   "pourquoi": "Miyazaki au métier : la tapisserie s'anime."
+  },
+  {
+   "idweb": "26-118630",
+   "objet": "PRESTATIONS DE COORDINATION DE LA PROGRAMMATION DU PLATEAU \"DEBATS ET RENCONTRES\" DU FESTIVAL INTERNATIONAL DE SCIENCE FICTION DE NANTES \"UTOPIALES\"",
+   "nomacheteur": "SPL La Cité des Congrès de Nantes",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Evénementiel"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118630",
+   "pourquoi": "Utopiales : la puissance publique invite les aliens."
+  },
+  {
+   "idweb": "26-118425",
+   "objet": "Travaux de reprise de concessions funéraires échues, non renouvelées ou abandonnées du cimetière communal de la Ville de Saint-Lô, comprenant les opérations d'exhumation pour la pé",
+   "nomacheteur": "Ville de Saint-Lô",
+   "code_departement": [
+    "50"
+   ],
+   "descripteur_libelle": [
+    "Cimetière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118425",
+   "pourquoi": "Saint-Lô déterre ses concessions abandonnées."
+  },
+  {
+   "idweb": "26-118818",
+   "objet": "Fourniture et pose de cavurnes, de columbariums et d'accessoires funéraires destinés au cimetière de la Ville de Saint-Lô pour la période 2027 - 2030",
+   "nomacheteur": "Ville de Saint-Lô",
+   "code_departement": [
+    "50"
+   ],
+   "descripteur_libelle": [
+    "Articles funéraires, cercueil"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118818",
+   "pourquoi": "Saint-Lô s'équipe pour l'après-vie 2027."
+  },
+  {
+   "idweb": "26-118078",
+   "objet": "Marché de conception et réalisation scénographique - Tèrra Aventura",
+   "nomacheteur": "Communauté des Communes de la Haute Saintonge",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Décoration (travaux)",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118078",
+   "pourquoi": "Tèrra Aventura : l'argent public cache des trésors."
+  },
+  {
+   "idweb": "26-118643",
+   "objet": "Evaluation d’une campagne d’information et de promotion de la pintade cofinancée par l’Union Européenne (au titre du règlement UE N° 1144/2014 du Parlement et du Conseil)",
+   "nomacheteur": "Comité interprofessionnel Pintade",
+   "code_departement": [
+    "35",
+    "44",
+    "49",
+    "72",
+    "75",
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Etude",
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118643",
+   "pourquoi": "La pintade sous le microscope de Bruxelles."
+  },
+  {
+   "idweb": "26-118769",
+   "objet": "Marché réservé d'entretien des espaces verts",
+   "nomacheteur": "CPAM DE LA GIRONDE",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Espaces verts"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118769",
+   "pourquoi": "CPAM Gironde : tonte de gazon sur ordonnance."
+  },
+  {
+   "idweb": "26-117948",
+   "objet": "Fourniture de rongeurs, matériels de stabulation, litières, aliments et contrôles sanitaires pour l'Université de Rouen Normandie",
+   "nomacheteur": "Université de Rouen Normandie",
+   "code_departement": [
+    "76"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Aliments pour animaux",
+    "Analyses médicales, biologiques",
+    "Animaux",
+    "Transport",
+    "Equipements spécialisés",
+    "Laboratoire (fourniture)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117948",
+   "pourquoi": "Des souris pour la science, livraison comprise."
+  },
+  {
+   "idweb": "26-118048",
+   "objet": "Services d'organisation d'activités de sports mécaniques pour les centres de vacances de jeunes de l'IGESA",
+   "nomacheteur": "Institution de Gestion Sociale des Armées - IGESA",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118048",
+   "pourquoi": "IGESA : vacances jeunes, bruit et pétrole."
+  },
+  {
+   "idweb": "26-118172",
+   "objet": "Réalisation de supports d’interprétation, fourniture de spécimens naturalisés et fourniture - pose d’équipements audiovisuels.",
+   "nomacheteur": "SM PARC NATUREL REG BALLONS DES VOSGES",
+   "code_departement": [
+    "68"
+   ],
+   "descripteur_libelle": [
+    "Audiovisuel",
+    "Equipement muséographique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118172",
+   "pourquoi": "Le parc naturel commande ses résidents empaillés."
+  }
+ ]
+}
