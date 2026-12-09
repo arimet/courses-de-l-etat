@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-09",
+ "total": 232,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-119241",
+   "objet": "Plage de la ville du Havre - Installation d'un balisage du plan d'eau",
+   "nomacheteur": "Ville du Havre",
+   "code_departement": [
+    "76"
+   ],
+   "descripteur_libelle": [
+    "Plage",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119241"
+  },
+  {
+   "idweb": "26-119264",
+   "objet": "Acquisition, livraison de 3 enceintes à climat constant pour la réalisation d’élevage d’insectes et d’infections expérimentales avec des agents pathogènes de niveau BSL2 et BSL3",
+   "nomacheteur": "Université de Reims Champagne Ardenne",
+   "code_departement": [
+    "51"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119264"
+  },
+  {
+   "idweb": "26-118614",
+   "objet": "Prestations de surveillance des plages sur la commune de Marseillan pour les saisons 2027 à 2030",
+   "nomacheteur": "Marseillan",
+   "code_departement": [
+    "34"
+   ],
+   "descripteur_libelle": [
+    "Plage",
+    "Surveillance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118614"
+  },
+  {
+   "idweb": "26-119067",
+   "objet": "Matériel Technique De Spectacle « Son Et Lumière » : Maintenance, Achat De Matériels Techniques, De Consommables Associes, Et Location De Matériel Pour Les Besoins De La Ville Du P",
+   "nomacheteur": "Commune Le Pradet",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Maintenance",
+    "Location (matériels)",
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119067"
+  },
+  {
+   "idweb": "26-119134",
+   "objet": "ENTRETIEN COURANT ET PONCTUEL DE DEUX TRONÇONS DE COURS D’EAU SUR LES COMMUNES DE VARS ET D’ECUELLE (HAUTE-SAONE)",
+   "nomacheteur": "Communauté de Communes Val de Gray",
+   "code_departement": [
+    "70"
+   ],
+   "descripteur_libelle": [
+    "Rivières/ruisseaux",
+    "Berge",
+    "Curage",
+    "Drainage",
+    "Travaux dans l'eau"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119134"
+  },
+  {
+   "idweb": "26-118335",
+   "objet": "PRESTATION DE GESTION DE PERSONNELS INTERIMAIRES",
+   "nomacheteur": "EPLEFPA du Bas-Rhin",
+   "code_departement": [
+    "67"
+   ],
+   "descripteur_libelle": [
+    "Mise à disposition de personnel",
+    "Travaux agricoles"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118335"
+  },
+  {
+   "idweb": "26-118402",
+   "objet": "Acquisition de batteries stationnaires de moins de 20Ah",
+   "nomacheteur": "CND..",
+   "code_departement": [
+    "45",
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Matériel électrique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118402"
+  },
+  {
+   "idweb": "26-118224",
+   "objet": "Conception et réalisation du journal municipal",
+   "nomacheteur": "Mairie de Lège-Cap Ferret",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Edition",
+    "Impression"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118224"
+  },
+  {
+   "idweb": "26-118400",
+   "objet": "Station de dépollution de la Baumette, conception et réalisation de travaux d'optimisation et exploitation de l'ensemble des équipements",
+   "nomacheteur": "Angers Loire Metropole (49)",
+   "code_departement": [
+    "49"
+   ],
+   "descripteur_libelle": [
+    "Maintenance",
+    "Dépollution",
+    "Ouvrage d'infrastructure",
+    "Station d'épuration (exploitation)",
+    "Station d'épuration (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118400"
+  },
+  {
+   "idweb": "26-118529",
+   "objet": "Maintenances et fournitures des équipements de sécurité électrique pour le GHT Cévennes Gard Camargue",
+   "nomacheteur": "GHT Cévennes-Gard-Camargue",
+   "code_departement": [
+    "30"
+   ],
+   "descripteur_libelle": [
+    "Maintenance",
+    "Groupe électrogène",
+    "Onduleur"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118529"
+  }
+ ]
+}
