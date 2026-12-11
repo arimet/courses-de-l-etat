@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-10",
+ "total": 314,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-119354",
+   "objet": "Organisation technique et artistique du festival estival des \"Mardis du Lac\" sur le site du Lac des Sapins - saisons 2027 - 2028 - 2029",
+   "nomacheteur": "Syndicat mixte du Lac des Sapins",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Evénementiel",
+    "Spectacle"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119354"
+  },
+  {
+   "idweb": "26-118988",
+   "objet": "Opération de fouille archéologique préventive pour le projet d'extension de la ZA de Bois-Brûlé à St-Laurent de la Prée",
+   "nomacheteur": "Communauté d'agglomération Rochefort Océan",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Fouille archéologique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118988"
+  },
+  {
+   "idweb": "26-119721",
+   "objet": "Commune de Martigues -  Fourniture de foin, de litières et de produits alimentaires pour les animaux",
+   "nomacheteur": "Commune De Martigues",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Aliments pour animaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119721"
+  },
+  {
+   "idweb": "26-119712",
+   "objet": "Maintenance, entretien et dépannage de l'élévateur à bateaux du port de plaisance Chantereyne",
+   "nomacheteur": "Port de plaisance",
+   "code_departement": [
+    "50"
+   ],
+   "descripteur_libelle": [
+    "Maintenance",
+    "Installation portuaire",
+    "Prestations de services",
+    "Appareil élévateur"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119712"
+  },
+  {
+   "idweb": "26-118664",
+   "objet": "Fourniture de titres cadeaux et de titres à vocation culturelle pour le Département de Tarn et Garonne",
+   "nomacheteur": "DEPARTEMENT DE TARN ET GARONNE",
+   "code_departement": [
+    "82"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118664"
+  },
+  {
+   "idweb": "26-119606",
+   "objet": "Marché mutualisé de prestations de service relatif à la télésurveillance et au gardiennage pour le compte des URSSAF Alsace, Champagne-Ardenne, Franche–Comté et Lorraine",
+   "nomacheteur": "URSSAF D ALSACE",
+   "code_departement": [
+    "25",
+    "39",
+    "51",
+    "52",
+    "54",
+    "55",
+    "57",
+    "67",
+    "88"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage",
+    "Télésurveillance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119606"
+  },
+  {
+   "idweb": "26-119386",
+   "objet": "Mission de maîtrise d'œuvre pour la création d'un réseau de transfert des eaux usées du futur pôle d'échange multimodal de Musical Plage",
+   "nomacheteur": "Communauté de Communes du Sud (976)",
+   "code_departement": [
+    "976"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre",
+    "Assainissement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119386"
+  },
+  {
+   "idweb": "26-119738",
+   "objet": "Travaux de réhabilitation du réseau d'eau usées, Place du Marché, avenue de la Grande Plage, avenue de l'Océan- Commune de Saint-Georges-de-Didonne",
+   "nomacheteur": "COMMUNAUTÉ D'AGGLOMÉRATION ROYAN ATLANTIQUE",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Assainissement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119738"
+  },
+  {
+   "idweb": "26-119399",
+   "objet": "Les Etudes Et Le Suivi Des Travaux De Securisation Et De Depollution Pyrotechnique Des Sols",
+   "nomacheteur": "Bordeaux Métropole",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119399"
+  },
+  {
+   "idweb": "26-118712",
+   "objet": "Conversion de l'irrigation gravitaire par un réseau sous pression - Phase 2",
+   "nomacheteur": "ASA STE CECILE LES VIGNES",
+   "code_departement": [
+    "84"
+   ],
+   "descripteur_libelle": [
+    "Canalisations",
+    "Forage",
+    "Irrigation",
+    "Station de pompage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118712"
+  }
+ ]
+}
