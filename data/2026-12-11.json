@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-11",
+ "total": 276,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-119141",
+   "objet": "Pêche de sauvegarde et de décompression",
+   "nomacheteur": "Société du Canal Seine-Nord Europe",
+   "code_departement": [
+    "60"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119141",
+   "pourquoi": "Les poissons font des pauses déco."
+  },
+  {
+   "idweb": "26-119854",
+   "objet": "Construction d'une fumière au Haras de Saint-Lô",
+   "nomacheteur": "Syndicat Mixte du Pôle Hippique",
+   "code_departement": [
+    "50"
+   ],
+   "descripteur_libelle": [
+    "Gros oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119854",
+   "pourquoi": "Le haras officiel du compost royal."
+  },
+  {
+   "idweb": "26-120161",
+   "objet": "Montage, démontage, entretien et maintenance de l’escalier facilitant l’accès au sommet de la Dune du Pilat",
+   "nomacheteur": "Syndicat Mixte de la Grande Dune du Pilat",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Manutention"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120161",
+   "pourquoi": "L'escalier qui joue à cache-cache avec le sable."
+  },
+  {
+   "idweb": "26-119975",
+   "objet": "Création et adaptation de spectacles « Châteaux et Légendes». Spectacles familiaux dans dix châteaux forts alsaciens.",
+   "nomacheteur": "Collectivité européenne d Alsace",
+   "code_departement": [
+    "67",
+    "68"
+   ],
+   "descripteur_libelle": [
+    "Spectacle"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119975",
+   "pourquoi": "Dix châteaux, une seule facture pour le dragon."
+  },
+  {
+   "idweb": "26-119251",
+   "objet": "ACHAT D'ARMES, MUNITIONS ET ACCESSOIRES POUR LA POLICE MUNICIPALE",
+   "nomacheteur": "VILLE DE CLERMONT-FERRAND",
+   "code_departement": [
+    "63"
+   ],
+   "descripteur_libelle": [
+    "Armement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119251",
+   "pourquoi": "La mairie s'arme... pour de vrai."
+  },
+  {
+   "idweb": "26-119159",
+   "objet": "Réservation de places d’accueil d’enfants dans une structure conventionnée par les caisses d’allocations familiales (CAF) bénéficiant de l’agrément de la protection maternelle et infantile.",
+   "nomacheteur": "Ministère de l'Intérieur",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119159",
+   "pourquoi": "Le Ministère de l'Intérieur garde les petits."
+  },
+  {
+   "idweb": "26-119841",
+   "objet": "ENTRETIEN ET/OU RESTAURATION D’AMENAGEMENTS OU DE PETITS EQUIPEMENTS EN FAVEUR DE LA PETITE FAUNE DANS LE CADRE DE LA MISE EN OEUVRE DES MESURES D’EVITEMENT ET DE REDUCTION S’APPLIQUANT AUX GRANDS PRO",
+   "nomacheteur": "LIMOGES METROPOLE - Communauté urbaine",
+   "code_departement": [
+    "87"
+   ],
+   "descripteur_libelle": [
+    "Travaux forestiers",
+    "Espaces verts"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119841",
+   "pourquoi": "Des hôtels 5 étoiles pour mulots et crapauds."
+  },
+  {
+   "idweb": "26-119237",
+   "objet": "RESTAURATION DU GRAND SALON DE LA BASTIDE DU JAS DE BOUFFAN A AIX EN PROVENCE",
+   "nomacheteur": "Mairie d'Aix-en-Provence",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Peinture (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119237",
+   "pourquoi": "Le salon de Cézanne refait à neuf."
+  },
+  {
+   "idweb": "26-119457",
+   "objet": "Concession de service concernant l'exploitation, le développement et la commercialisation du tournoi international de Padel de Saint-Étienne Métropole",
+   "nomacheteur": "Saint-Etienne Métropole",
+   "code_departement": [
+    "42"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119457",
+   "pourquoi": "La métropole lance la balle, le privé smashe."
+  },
+  {
+   "idweb": "26-119957",
+   "objet": "Echafaudage et installation de chantier - rénovation de la salle des Pas perdus du Palais-Bourbon",
+   "nomacheteur": "Assemblée nationale",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Protection, chutes de pierres"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119957",
+   "pourquoi": "Échafaudage au Palais Bourbon : la République se refait une beauté."
+  }
+ ]
+}
