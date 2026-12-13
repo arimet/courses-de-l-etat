@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-12",
+ "total": 81,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-119783",
+   "objet": "NEO3",
+   "nomacheteur": "Ministere de l'intérieur et des outres mers",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Informatique (matériel)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119783",
+   "pourquoi": "L'Intérieur lance NEO3, suite de Matrix ?"
+  },
+  {
+   "idweb": "26-119647",
+   "objet": "RENOUVELLEMENT DU PARC DE PIANOS À QUEUE  DE LA CITÉ DES ARTS DE LA VILLE DE CHAMBERY",
+   "nomacheteur": "Ville de Chambéry",
+   "code_departement": [
+    "73"
+   ],
+   "descripteur_libelle": [
+    "Instruments de musique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119647",
+   "pourquoi": "Une flotte de pianos à queue à renouveler"
+  },
+  {
+   "idweb": "26-119737",
+   "objet": "Prestations de transports collectifs de personnes par voie routière",
+   "nomacheteur": "ECOLE NATIONALE DE L’AVIATION CIVILE",
+   "code_departement": [
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119737",
+   "pourquoi": "Aviation civile : déplacement en car obligatoire"
+  },
+  {
+   "idweb": "26-119629",
+   "objet": "Marché d'achat de six tracteurs d'occasions",
+   "nomacheteur": "EPLEFPA de Pau Montardon",
+   "code_departement": [
+    "64"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (acquisition)",
+    "Matériel agricole, horticole"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119629",
+   "pourquoi": "Six tracteurs d'occasion pour former les pros"
+  },
+  {
+   "idweb": "26-119754",
+   "objet": "Acquisition de fournitures horticoles végétales et non végétales pour les besoins des services de la Ville de Charleville-Mézières-.",
+   "nomacheteur": "Service Achats Responsables",
+   "code_departement": [
+    "8",
+    "51",
+    "52",
+    "10",
+    "59",
+    "54",
+    "57"
+   ],
+   "descripteur_libelle": [
+    "Travaux forestiers"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119754",
+   "pourquoi": "De l'horticole « non végétal » pour la ville"
+  },
+  {
+   "idweb": "26-119670",
+   "objet": "Index numérique responsable_audits et formations",
+   "nomacheteur": "AUVERGNE RHONE ALPES TOURISME",
+   "code_departement": [
+    "69",
+    "63"
+   ],
+   "descripteur_libelle": [
+    "Formation",
+    "Informatique (prestations de services)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119670",
+   "pourquoi": "Tourisme vert : auditer le numérique responsable"
+  },
+  {
+   "idweb": "26-119586",
+   "objet": "Location de véhicules frigorifiques",
+   "nomacheteur": "Syndicat de gestion de la cuisine centrale la Grande Tablée",
+   "code_departement": [
+    "39"
+   ],
+   "descripteur_libelle": [
+    "Véhicules"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119586",
+   "pourquoi": "La Grande Tablée : le frigo est mobile"
+  },
+  {
+   "idweb": "26-119621",
+   "objet": "MARCHE PUBLIC RELATIF A UN CONCOURS DE MAÎTRISE D’OEUVRE DANS LE CADRE DE LA CONSTRUCTION D’UN CENTRE MULTI-ACCUEIL (CMA) DU QUARTIER DES PRESIDENTS.",
+   "nomacheteur": "Ville de Maubeuge",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119621",
+   "pourquoi": "Crèche présidentielle au quartier des Présidents"
+  },
+  {
+   "idweb": "26-119642",
+   "objet": "Impression de supports de communication, fabrication de gadgets et papeterie pré imprimée pour le groupement de commande Sète agglopôle",
+   "nomacheteur": "Sète agglopôle Méditerranée",
+   "code_departement": [
+    "34"
+   ],
+   "descripteur_libelle": [
+    "Impression",
+    "Imprimés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119642",
+   "pourquoi": "Sète agglopôle : fabrication officielle de gadgets"
+  },
+  {
+   "idweb": "26-119769",
+   "objet": "Prestation de polysomnographie pour le Centre Hospitalier d'AURILLAC et pour le compte du Centre Hospitalier de MAURIAC",
+   "nomacheteur": "Centre Hospitalier d'Aurillac - Etablissement support du GHT Cantal",
+   "code_departement": [
+    "15"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119769",
+   "pourquoi": "L'hôpital sous-traite le sommeil des patients"
+  }
+ ]
+}
