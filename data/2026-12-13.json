@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-13",
+ "total": 192,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-119825",
+   "objet": "Fourniture, marquage et livraison d’objets promotionnels, de coupes, trophées et médailles pour les besoins des services du Département des Bouches-du-Rhône - 11 Lots",
+   "nomacheteur": "Département des Bouches du Rhône",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Objet publicitaire"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119825"
+  },
+  {
+   "idweb": "26-120302",
+   "objet": "Mise en place et fourniture de chèques cadeaux locaux et personnalisés : solution clé en main",
+   "nomacheteur": "Bièvre Isère",
+   "code_departement": [
+    "38"
+   ],
+   "descripteur_libelle": [
+    "Imprimés",
+    "Publicité, Communication",
+    "Chèque cadeau",
+    "Objet publicitaire"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120302"
+  },
+  {
+   "idweb": "26-119837",
+   "objet": "Prestations de prévention incendie, d’interventions sur sinistres et de gestion d’alarmes sur les sites pyrotechniques de Toulon et Tourris de l’Etablissement principal Munitions Provence Méditerranée",
+   "nomacheteur": "Plate-forme commissariat Sud",
+   "code_departement": [
+    "83",
+    "13",
+    "6",
+    "75",
+    "93"
+   ],
+   "descripteur_libelle": [
+    "Détection incendie",
+    "Sécurité incendie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119837"
+  },
+  {
+   "idweb": "26-119887",
+   "objet": "ACCORD-CADRE DE FOURNITURE ET DE LIVRAISON DE PLANTES, D’ARBUSTES ET DE SAPINS POUR LA VILLE DE SCEAUX",
+   "nomacheteur": "ville de sceaux",
+   "code_departement": [
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Végétaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-119887"
+  },
+  {
+   "idweb": "26-120296",
+   "objet": "Collecte, transport et traitement des déchets de différents sites du SGCD du Rhône",
+   "nomacheteur": "Ministère de l'intérieur Secrétariat général départemental commun du Rhône",
+   "code_departement": [
+    "1",
+    "7",
+    "15",
+    "26",
+    "38",
+    "42",
+    "43",
+    "63",
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Carton",
+    "Collecte sélective",
+    "Déchets non ménagers (prestations)",
+    "Plastique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120296"
+  },
+  {
+   "idweb": "26-120116",
+   "objet": "Investigations complémentaires sur réseaux enterrés sur le territoire de la DIR Ouest",
+   "nomacheteur": "DIR O",
+   "code_departement": [
+    "35",
+    "22",
+    "29",
+    "56",
+    "53",
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Réseaux divers",
+    "Voirie et réseaux divers",
+    "Canalisations",
+    "Curage",
+    "Topographie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120116"
+  },
+  {
+   "idweb": "26-120047",
+   "objet": "Accord-cadre de travaux de couverture, d'étanchéité et d'ouvrages de toiture",
+   "nomacheteur": "RATP REAL ESTATE",
+   "code_departement": [
+    "75",
+    "94",
+    "93",
+    "92",
+    "77",
+    "91",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Couverture",
+    "Etanchéité",
+    "Zinguerie",
+    "Gouttières",
+    "Isolation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120047"
+  },
+  {
+   "idweb": "26-120155",
+   "objet": "Construction de la médiathèque-archives dans le quartier Jean Zay",
+   "nomacheteur": "HOTEL DE VILLE ANTONY",
+   "code_departement": [
+    "92",
+    "93",
+    "75",
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Peinture (travaux)",
+    "Plomberie (travaux)",
+    "Electricité (travaux)",
+    "Chauffage (travaux)",
+    "Gros oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120155"
+  },
+  {
+   "idweb": "26-120018",
+   "objet": "Maîtrise d'oeuvre relative au confortement des digues rive droite et rive gauche de l'Isère en aval de la courbe de Montailleur",
+   "nomacheteur": "Syndicat Mixte de l'Isère et de l'Arc en Combe de Savoie",
+   "code_departement": [
+    "73",
+    "69",
+    "38",
+    "74"
+   ],
+   "descripteur_libelle": [
+    "Enrochements",
+    "Digue",
+    "Terrassement",
+    "Rivières/ruisseaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120018"
+  },
+  {
+   "idweb": "26-120069",
+   "objet": "Fourniture et installation d’écrans et de systèmes de visioconférence pour les établissements du CSTB",
+   "nomacheteur": "CSTB.",
+   "code_departement": [
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Audiovisuel",
+    "Informatique (matériel)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120069"
+  }
+ ]
+}
