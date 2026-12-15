@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-15",
+ "total": 1,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-120325",
+   "objet": "Nettoyage de locaux tertiaires, d’hébergement, d’hôtellerie, de plonge et prestation de plonge au profit des unités ou formations bénéficiaires soutenues par le GSC de BESANÇON.",
+   "nomacheteur": "PLATE-FORME COMMISSARIAT EST",
+   "code_departement": [
+    "25"
+   ],
+   "descripteur_libelle": [
+    "Nettoyage de locaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120325"
+  }
+ ]
+}
