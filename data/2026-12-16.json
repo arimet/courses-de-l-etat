@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-16",
+ "total": 51,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-120784",
+   "objet": "Fourniture de barrages de protection contre les échouements d’algues sargasses",
+   "nomacheteur": "Secretariat Général Commun de la Guadeloupe - Direction des achats des services de l’Éta",
+   "code_departement": [
+    "971"
+   ],
+   "descripteur_libelle": [
+    "Barrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120784",
+   "pourquoi": "L'État lève des barrages anti-algues."
+  },
+  {
+   "idweb": "26-120943",
+   "objet": "Livraison d'un stand de tir mobile au profit du SGAMI Sud (13)",
+   "nomacheteur": "SGAMI SUD",
+   "code_departement": [
+    "13",
+    "83",
+    "6",
+    "84",
+    "34",
+    "30",
+    "5",
+    "31",
+    "66"
+   ],
+   "descripteur_libelle": [
+    "Véhicules",
+    "Bâtiments modulaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120943",
+   "pourquoi": "Stand de tir mobile livré au SGAMI."
+  },
+  {
+   "idweb": "26-120892",
+   "objet": "FOURNITURE DE REPERES AURICULAIRES OFFICIELS D'IDENTIFICATION DE L'ESPECE BOVINE\nET MATERIEL DE POSE ASSOCIE\nET LEUR ACHEMINEMENT AUX LIEUX DE LIVRAISON",
+   "nomacheteur": "CHAMBRE AGRICULTURE DE LA LOIRE",
+   "code_departement": [
+    "42"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120892",
+   "pourquoi": "L'identité officielle, au creux de l'oreille."
+  },
+  {
+   "idweb": "26-120963",
+   "objet": "Prestations d’entretien courant des espaces verts des jardins des sites de la grande chancellerie de la légion d’honneur et travaux ponctuels d’élagage",
+   "nomacheteur": "GRANDE CHANCELLERIE DE LA LEGION D HONNEUR",
+   "code_departement": [
+    "75",
+    "78",
+    "93"
+   ],
+   "descripteur_libelle": [
+    "Espaces verts"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120963",
+   "pourquoi": "Tondre la pelouse des grands croix."
+  },
+  {
+   "idweb": "26-120834",
+   "objet": "2026A0273 - Enseignement et encadrement de l’activité « voile » aux enfants accueillis à l’École Départementale de la Mer située à Saint Jean Cap Ferrat",
+   "nomacheteur": "CD des A-M - Direction de la citoyenneté, de la jeunesse et des sports (DCJS)",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Formation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120834",
+   "pourquoi": "L'école buissonnière a le pied marin."
+  },
+  {
+   "idweb": "26-120883",
+   "objet": "MARCHÉ DE COMMUNICATION POUR LE RECRUTEMENT DE L’ARMÉE DE L’AIR ET DE L’ESPACE POUR LA PÉRIODE 2027-2031",
+   "nomacheteur": "SGA / SDPAMG",
+   "code_departement": [
+    "75",
+    "37",
+    "91",
+    "92",
+    "95",
+    "93",
+    "78",
+    "94",
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120883",
+   "pourquoi": "Recrutement : l'Armée de l'Air vise l'espace."
+  },
+  {
+   "idweb": "26-120921",
+   "objet": "Accord cadre à bons de commande pour la fourniture et la pose de dispositifs d'interprétation du bien UNESCO canal du midi.",
+   "nomacheteur": "VNF - DTSO",
+   "code_departement": [
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Panneaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120921",
+   "pourquoi": "Le Canal du Midi se met en scène."
+  },
+  {
+   "idweb": "26-120809",
+   "objet": "Fourniture de chèques d'accompagnement personnalisés pour les personnes en difficultés (C.A.P)",
+   "nomacheteur": "CONSEIL DEPARTEMENTAL DU VAR",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120809",
+   "pourquoi": "Des chèques sur mesure contre la précarité."
+  },
+  {
+   "idweb": "26-120786",
+   "objet": "Marchés pour les équipements du Musée Historique de Villèle dans le cadre de la réhabilitation complète du site lots 17 à 26.",
+   "nomacheteur": "DEPARTEMENT DE LA REUNION",
+   "code_departement": [
+    "974"
+   ],
+   "descripteur_libelle": [
+    "Equipement muséographique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120786",
+   "pourquoi": "Meubler l'histoire de l'esclavage à La Réunion."
+  },
+  {
+   "idweb": "26-120876",
+   "objet": "2651F0046 Analyses sédimentaires et suivi de fosses sur le secteur de la DTRS",
+   "nomacheteur": "Voies navigables de France Direction Territoriale Rhône Saône",
+   "code_departement": [
+    "69",
+    "71"
+   ],
+   "descripteur_libelle": [
+    "Analyses médicales, biologiques"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120876",
+   "pourquoi": "Surveiller les fosses du Rhône-Saône."
+  }
+ ]
+}
