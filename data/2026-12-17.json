@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-17",
+ "total": 442,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-121115",
+   "objet": "26DSP09- DELEGATION DE SERVICE PUBLIC (DSP) POUR L'EXPLOITATION D'ACTIVITES DE BAINS DE MER SUR LA CONCESSION DE LA PLAGE ARTIFICIELLE DU  MOURILLON\n COMMUNE DE TOULON-LOT DE PLAGE N°5",
+   "nomacheteur": "METROPOLE TOULON PROVENCE MEDITERRANEE",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Délégation de service public"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121115"
+  },
+  {
+   "idweb": "26-122055",
+   "objet": "CPER RACAM 2025 - drone de surface",
+   "nomacheteur": "UNIVERSITÉ BRETAGNE SUD",
+   "code_departement": [
+    "56"
+   ],
+   "descripteur_libelle": [
+    "Mécanique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122055"
+  },
+  {
+   "idweb": "26-121137",
+   "objet": "Fourniture et livraison des denrées alimentaires pour les animaux du parc zoologique de Maubeuge",
+   "nomacheteur": "Ville de Maubeuge",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Aliments pour animaux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121137"
+  },
+  {
+   "idweb": "26-122073",
+   "objet": "Acquisition de jeux et jouets",
+   "nomacheteur": "Ville de Saint-Quentin",
+   "code_departement": [
+    "2"
+   ],
+   "descripteur_libelle": [
+    "Jeux, jouets"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122073"
+  },
+  {
+   "idweb": "26-121097",
+   "objet": "Accord cadre - Acquisition d'objets promotionnels ou cadeaux personnalisés à l'effigie du Conseil Départemental des Ardennes-.",
+   "nomacheteur": "Conseil Départemental des Ardennes",
+   "code_departement": [
+    "8"
+   ],
+   "descripteur_libelle": [
+    "Habillement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121097"
+  },
+  {
+   "idweb": "26-121023",
+   "objet": "Acquisition de jeux et jouets périscolaires pour les enfants et adolescents participant aux ateliers et aux centres de loisirs pour les enfants et adolescents de 0 à 17 ans",
+   "nomacheteur": "Ville de Levallois",
+   "code_departement": [
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Jeux, jouets"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121023"
+  },
+  {
+   "idweb": "26-122004",
+   "objet": "Diagnostics Pollutions (Amiante - Plomb - Hap) Et Termites/Autres Insectes\nDans Le Cadre Du Projet De Construction Et De Rehabillitation De\nL'Ufr Sciences Et Techniques",
+   "nomacheteur": "Cenovia Cites",
+   "code_departement": [
+    "72"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Amiante (diagnostic)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122004"
+  },
+  {
+   "idweb": "26-121396",
+   "objet": "Upgrade machine de stéréolithographie",
+   "nomacheteur": "UCBL1",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Laboratoire (matériel)",
+    "Matériel de précision",
+    "Machines-outils",
+    "Equipements spécialisés",
+    "Equipement industriel",
+    "Equipement thermique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121396"
+  },
+  {
+   "idweb": "26-121526",
+   "objet": "Collecte des déchets en bas de quai des déchèteries de Ploërmel Communauté",
+   "nomacheteur": "Déchets",
+   "code_departement": [
+    "56"
+   ],
+   "descripteur_libelle": [
+    "Végétaux",
+    "Bois",
+    "Déchets non ménagers (prestations)",
+    "Plastique",
+    "Carton"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121526"
+  },
+  {
+   "idweb": "26-120584",
+   "objet": "Gestion de fourrière animale sans capture ni transport",
+   "nomacheteur": "Montluçon Communauté",
+   "code_departement": [
+    "3"
+   ],
+   "descripteur_libelle": [
+    "Animaux",
+    "Fourrière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120584"
+  }
+ ]
+}
