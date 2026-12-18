@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-18",
+ "total": 374,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-122549",
+   "objet": "Délégation de service public pour la gestion et l'exploitation du Cinéma Les Alizés",
+   "nomacheteur": "Ville de Bron",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Délégation de service public",
+    "Vidéo, cinéma"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122549"
+  },
+  {
+   "idweb": "26-121582",
+   "objet": "Réalisation de fouilles archéologiques sur les projets d'aménagement, de bâtiments ou d'assainissement dans le cadre de prescriptions par la Direction Régionale des Affaires Culturelles (DRAC)",
+   "nomacheteur": "GRANDLYON Métropole",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Fouille archéologique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121582"
+  },
+  {
+   "idweb": "26-123070",
+   "objet": "Chalet des caisses nordiques",
+   "nomacheteur": "Département de la Drôme",
+   "code_departement": [
+    "26"
+   ],
+   "descripteur_libelle": [
+    "Menuiserie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123070"
+  },
+  {
+   "idweb": "26-121702",
+   "objet": "Contrôle diurne et nocturne des installations d'éclairage public et des illuminations festives sur le territoire de Bordeaux Métropole",
+   "nomacheteur": "Bordeaux Métropole",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Eclairage public"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121702"
+  },
+  {
+   "idweb": "26-121744",
+   "objet": "Prestations de traitement contre les nuisibles et les parasites au profit des entités soutenues par le GSC de Draguignan",
+   "nomacheteur": "PFC Sud",
+   "code_departement": [
+    "83",
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Dératisation, désinsectisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121744"
+  },
+  {
+   "idweb": "26-121986",
+   "objet": "Travaux de reconstruction partielle du grand orgue de tribune de l'église Saint Eustache (Paris 1er)",
+   "nomacheteur": "VILLE de PARIS - DFA - SDA",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Orgue"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121986"
+  },
+  {
+   "idweb": "26-122701",
+   "objet": "Prestations de gardiennage, de surveillance et de sécurisation des Fêtes de Jeanne d'Arc (2027 à 2028) et du Festival de Loire (2027) (3 lots)",
+   "nomacheteur": "Ville d'Orléans",
+   "code_departement": [
+    "45"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage",
+    "Surveillance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122701"
+  },
+  {
+   "idweb": "26-121779",
+   "objet": "Prestations de formation à destination des agents  de la Ville de Troyes, de Troyes Champagne Métropole,  du CMAS de Troyes et de la Maison du Boulanger Relance des lots 13-15-16 et 22-.",
+   "nomacheteur": "Service commande publique",
+   "code_departement": [
+    "10"
+   ],
+   "descripteur_libelle": [
+    "Formation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121779"
+  },
+  {
+   "idweb": "26-121975",
+   "objet": "Service public des spectacles tauromachiques de la Ville de Nîmes : mission d'assistance au choix du mode de gestion et à sa mise en œuvre",
+   "nomacheteur": "Ville de Nîmes",
+   "code_departement": [
+    "30"
+   ],
+   "descripteur_libelle": [
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121975"
+  },
+  {
+   "idweb": "26-121740",
+   "objet": "Prestations d’élagage et d’entretien sur le patrimoine arboré de la Ville de Troyes et Troyes Champagne Métropole-.",
+   "nomacheteur": "Service commande publique",
+   "code_departement": [
+    "10"
+   ],
+   "descripteur_libelle": [
+    "Espaces verts"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121740"
+  }
+ ]
+}
