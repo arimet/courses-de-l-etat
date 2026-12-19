@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-19",
+ "total": 11,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-122264",
+   "objet": "Fabrication d’ensembles non-feu pour personnel de pont d’envol",
+   "nomacheteur": "PFC RBT",
+   "code_departement": [
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Habillement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122264",
+   "pourquoi": "Pompiers du Charles de Gaulle habillés."
+  },
+  {
+   "idweb": "26-122233",
+   "objet": "Animations nature, patrimoine et santé/bien être dans les Espaces Naturels Sensibles du Département de la Manche - Relance des lots n°4 et 7 de DGERN-289-26",
+   "nomacheteur": "Département de la Manche",
+   "code_departement": [
+    "50"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122233",
+   "pourquoi": "Yoga dans la vase, département paye."
+  },
+  {
+   "idweb": "26-122234",
+   "objet": "Acquisition, transport et installation de bâtiments modulaires et conteneurs à usage de base nautique",
+   "nomacheteur": "VILLE DE SAINT NAZAIRE",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Bâtiments modulaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122234",
+   "pourquoi": "La base nautique en kit IKEA."
+  },
+  {
+   "idweb": "26-122240",
+   "objet": "Travaux de démolition partielle ou totale du patrimoine bâti communautaire",
+   "nomacheteur": "Communauté d'Agglomération Sophia Antipolis",
+   "code_departement": [
+    "6",
+    "83",
+    "13",
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Démolition"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122240",
+   "pourquoi": "Détruire le patrimoine pour l'avenir."
+  },
+  {
+   "idweb": "26-122227",
+   "objet": "Prestations de surveillance humaine, sécurité incendie et gardiennage de propriétés ou biens immeubles affectés aux services de la Métropole de Lyon, et de manifestations organisées par la collectivit",
+   "nomacheteur": "Métropole de Lyon",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Surveillance",
+    "Gardiennage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122227",
+   "pourquoi": "Gardiens pour les soirées de la métropole."
+  },
+  {
+   "idweb": "26-122229",
+   "objet": "Convention de participation pour la mise en oeuvre de couvertures complémentaires de prévoyance au profit des agents du Département  du Pas-de-Calais",
+   "nomacheteur": "Conseil Départemental du Pas-de-Calais",
+   "code_departement": [
+    "62"
+   ],
+   "descripteur_libelle": [
+    "Assurance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122229",
+   "pourquoi": "Prévoyance : le département assure ses agents."
+  },
+  {
+   "idweb": "26-122262",
+   "objet": "ACCORD CADRE POUR LA FOURNITURE DE VEHICULES ELECTRIQUES DE TOURISME ET UTILITAIRES",
+   "nomacheteur": "Syndicat Départemental des Energies de la Creuse",
+   "code_departement": [
+    "23"
+   ],
+   "descripteur_libelle": [
+    "Véhicules"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122262",
+   "pourquoi": "La Creuse branchée sur le 220."
+  },
+  {
+   "idweb": "26-122258",
+   "objet": "Accord-cadre de suivis écologiques des mesures compensatoires",
+   "nomacheteur": "ANNEMASSE-LES VOIRONS AGGLOMERATION",
+   "code_departement": [
+    "74"
+   ],
+   "descripteur_libelle": [
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122258",
+   "pourquoi": "Écologues surveillent la pousse des compensations."
+  },
+  {
+   "idweb": "26-122260",
+   "objet": "Maitrise d'œuvre pour la réhabilitation extension de l'école des Bois et la construction d'un nouvel espace jeunes à Ornex",
+   "nomacheteur": "COMMUNE D'ORNEX",
+   "code_departement": [
+    "1"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122260",
+   "pourquoi": "École des Bois : des architectes aux fourneaux."
+  },
+  {
+   "idweb": "26-122221",
+   "objet": "Exploitation, maintenance, entretien et supervision des ouvrages enterrés d'assainissement (eaux usées, eaux pluviales urbaines)",
+   "nomacheteur": "CA GRAND PARIS SUD SEINE ESSONNE SENART",
+   "code_departement": [
+    "91",
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Assainissement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122221",
+   "pourquoi": "Les égouts de Grand Paris sous contrat."
+  }
+ ]
+}
