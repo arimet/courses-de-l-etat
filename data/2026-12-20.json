@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-20",
+ "total": 190,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-122976",
+   "objet": "Restauration et rénovation technique du théâtre Montansier (AO 8 lots)",
+   "nomacheteur": "Ville de Versailles",
+   "code_departement": [
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Electricité (travaux)",
+    "Plomberie (travaux)",
+    "Charpente",
+    "Maçonnerie",
+    "Ascenseur"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122976"
+  },
+  {
+   "idweb": "26-122776",
+   "objet": "STV26.14V Réalisation de fouilles archéologiques dans le cadre de l'aménagement de la ZAC Europe à Erstein.",
+   "nomacheteur": "Ville d'Erstein - ZONE ARTISANALE EUROPE",
+   "code_departement": [
+    "67"
+   ],
+   "descripteur_libelle": [
+    "Fouille archéologique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122776"
+  },
+  {
+   "idweb": "26-122632",
+   "objet": "26V0173AOO - Fourniture de livres destinés aux enfants de 2 à 6 ans pour Noël (2027/2028/2029)",
+   "nomacheteur": "Ville de Toulouse",
+   "code_departement": [
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Livres"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122632"
+  },
+  {
+   "idweb": "26-122921",
+   "objet": "Fourniture et livraison de chèques et de cartes cadeaux au profit des ressortissants du Ministère des Armées et des Anciens combattants relevant de la Base de Défense de Toulon",
+   "nomacheteur": "CERCLE DE LA BASE DE DEFENSE DE TOULON",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Chèque cadeau"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122921"
+  },
+  {
+   "idweb": "26-122619",
+   "objet": "Définition de la stratégie de communication France des vins de Loire et du plan d'actions 2027 - 2030",
+   "nomacheteur": "INTERLOIRE",
+   "code_departement": [
+    "37"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122619"
+  },
+  {
+   "idweb": "26-122938",
+   "objet": "Acquisition de détecteurs germanium (HPGe) et de systèmes de refroidissement",
+   "nomacheteur": "INSTITUT POLYTECHNIQUE DE GRENOBLE",
+   "code_departement": [
+    "38"
+   ],
+   "descripteur_libelle": [
+    "Matériel électronique",
+    "Matériel de précision",
+    "Machines-outils",
+    "Laboratoire (matériel)",
+    "Laboratoire (fourniture)",
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122938"
+  },
+  {
+   "idweb": "26-122874",
+   "objet": "Gestion Aire d'Accueil des Gens du Voyage 2027 2031",
+   "nomacheteur": "Communauté de communes du Val de Somme",
+   "code_departement": [
+    "80"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services",
+    "Aire d'accueil"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122874"
+  },
+  {
+   "idweb": "26-122814",
+   "objet": "LOT 4 – DESSERTE ET VIABILISATION DE LA PARCELLE PF12",
+   "nomacheteur": "SEBL GRAND EST",
+   "code_departement": [
+    "54",
+    "57",
+    "67",
+    "68"
+   ],
+   "descripteur_libelle": [
+    "Voirie et réseaux divers",
+    "Travaux de viabilité"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122814"
+  },
+  {
+   "idweb": "26-122867",
+   "objet": "26V1601 - Musée des Beaux-Arts - Exposition rétrospective Alexis Mossa - Restauration des oeuvres",
+   "nomacheteur": "VILLE DE NICE",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Oeuvre d'art",
+    "Equipement muséographique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122867"
+  },
+  {
+   "idweb": "26-123007",
+   "objet": "Exploitation des déchèteries",
+   "nomacheteur": "Quimper Bretagne Occidentale",
+   "code_departement": [
+    "29"
+   ],
+   "descripteur_libelle": [
+    "Déchetterie (exploitation)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123007"
+  }
+ ]
+}
