@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-21",
+ "total": 111,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-123565",
+   "objet": "Accord-cadre à bons de commande passé selon une procédure adaptée\n\"Prestations de gardiennage et de sécurité pour l'édition 2027 de Bordeaux Fête le Vin\"",
+   "nomacheteur": "OFFICE DE TOURISME ET DES CONGRES DE BORDEAUX METROPOLE",
+   "code_departement": [
+    "33",
+    "40"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123565"
+  },
+  {
+   "idweb": "26-123459",
+   "objet": "Fouilles Archéologiques - Zone d'Activité économique - ‘'Grille Midi'' à Le-Controis-en-Sologne",
+   "nomacheteur": "Communaute De Communes Val-De-Cher-Controis",
+   "code_departement": [
+    "41"
+   ],
+   "descripteur_libelle": [
+    "Fouille archéologique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123459"
+  },
+  {
+   "idweb": "26-123730",
+   "objet": "[Relance] Marché public de maîtrise d'œuvre pour la rénovation de la piste de Rink-Hockey de la patinoire Milou Ducourtioux à Coutras",
+   "nomacheteur": "MAIRIE DE COUTRAS",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre",
+    "Terrain de sport",
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123730"
+  },
+  {
+   "idweb": "26-123590",
+   "objet": "Mise en lumière et machines à effets pour les Jardins Biovès et les chars de la Fête du Citron® 2027.",
+   "nomacheteur": "Office de Tourisme de la ville de Menton",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Matériel électrique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123590"
+  },
+  {
+   "idweb": "26-123424",
+   "objet": "Fourniture, livraison, installation, mise en service et formation à l'utilisation de matériels professionnels destinés à la légumerie-conserverie communale",
+   "nomacheteur": "Commune d'Abbeville",
+   "code_departement": [
+    "80"
+   ],
+   "descripteur_libelle": [
+    "Cuisine (équipement)",
+    "Matériel de stérilisation",
+    "Hygiène (articles)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123424"
+  },
+  {
+   "idweb": "26-123675",
+   "objet": "Construction chaufferie bio masse réseau de chaleur",
+   "nomacheteur": "COMMUNE D ARNAC-POMPADOUR",
+   "code_departement": [
+    "19"
+   ],
+   "descripteur_libelle": [
+    "Charpente",
+    "Couverture",
+    "Serrurerie",
+    "Chauffage (travaux)",
+    "Réseaux divers"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123675"
+  },
+  {
+   "idweb": "26-123728",
+   "objet": "Communication opérationnelle 2027 de l'association FONCIER+",
+   "nomacheteur": "FONCIER PLUS",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123728"
+  },
+  {
+   "idweb": "26-123729",
+   "objet": "La présente consultation a pour objet le remplacement de la Gestion Technique du Bâtiment (GTB) de l'immeuble de bureaux situé 51 rue des Trois Fontanot à Nanterre (92000), propriété de la CRPN.\nLa...",
+   "nomacheteur": "ESSET Property Management",
+   "code_departement": [
+    "92",
+    "75",
+    "78",
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Chauffage (travaux)",
+    "Climatisation",
+    "Ventilation",
+    "Automatisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123729"
+  },
+  {
+   "idweb": "26-123338",
+   "objet": "Fourniture de denrées alimentaires pour les restaurants scolaires de Planguenoual et Morieux - Lots n°1 à 14",
+   "nomacheteur": "Ville de Lamballe-Armor",
+   "code_departement": [
+    "22"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires",
+    "Restauration collective"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123338"
+  },
+  {
+   "idweb": "26-123388",
+   "objet": "Concession de service public portant sur les aménagements et l'exploitation d'une aire de camping-cars à Dampierre-sur-Loire (Saumur) et de l'aire de services rattachée",
+   "nomacheteur": "Ville de Saumur (49)",
+   "code_departement": [
+    "49"
+   ],
+   "descripteur_libelle": [
+    "Aire d'accueil",
+    "Délégation de service public",
+    "Terrassement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123388"
+  }
+ ]
+}
