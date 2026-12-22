@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-22",
+ "total": 215,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-124016",
+   "objet": "Concession de licence pour la conception, la gestion et la commercialisation des produits dérivés de la marque Sorbonne Université, incluant la création et l’exploitation d’une boutique en ligne",
+   "nomacheteur": "Sorbonne Université",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124016",
+   "pourquoi": "La Sorbonne lance sa marque de goodies."
+  },
+  {
+   "idweb": "26-123909",
+   "objet": "Assurance annulation et risques matériels pour l'organisation de la Fête du Citron® 2027",
+   "nomacheteur": "Office de Tourisme de la ville de Menton",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Assurance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123909",
+   "pourquoi": "La Fête du Citron assure ses arrières."
+  },
+  {
+   "idweb": "26-123975",
+   "objet": "TRAVAUX DE RECONSTRUCTION DE LA FERME SUITE A SON EFFONDREMENT SALLE DARIUS MILHAUD ET DE RENFORCEMENT DE CHARPENTE SALLE FRANCIS PLANTÉ AU THEATRE",
+   "nomacheteur": "MAIRIE D'ORTHEZ",
+   "code_departement": [
+    "64",
+    "40"
+   ],
+   "descripteur_libelle": [
+    "Charpente"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123975",
+   "pourquoi": "Une ferme s'effondre dans la salle de spectacle."
+  },
+  {
+   "idweb": "26-123536",
+   "objet": "Acquisition d’une machine de fabrication additive métallique DED-LB à laser bleu (fil et poudre) pour l’École polytechnique",
+   "nomacheteur": "EPSCP / Ecole Polytechnique",
+   "code_departement": [
+    "91",
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Optique",
+    "Machines-outils"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123536",
+   "pourquoi": "Polytechnique s'offre une imprimante 3D métal laser."
+  },
+  {
+   "idweb": "26-124222",
+   "objet": "Evacuation, déconstruction et recyclage de quatre navires de pêche",
+   "nomacheteur": "SYNDICAT MIXTE des PORTS de PECHE-PLAISANCE de CORNOUAILLE",
+   "code_departement": [
+    "29"
+   ],
+   "descripteur_libelle": [
+    "Amiante (désamiantage)",
+    "Démolition"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124222",
+   "pourquoi": "Quatre chalutiers envoyés à la casse."
+  },
+  {
+   "idweb": "26-123336",
+   "objet": "Logistique d’œuvres d’art et prestations associées dans le cadre de leur déménagement depuis les réserves externalisées vers le Centre Pompidou Francilien à Massy | Vague 3 [lots 6 et 6 bis]",
+   "nomacheteur": "CNAC-GP",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Transport"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123336",
+   "pourquoi": "Le Pompidou vide ses réserves secrètes."
+  },
+  {
+   "idweb": "26-123420",
+   "objet": "Fourniture, livraison, installation et raccordement de Mobil-homes neufs ou d’occasion âgés de 12 ans maximum pour le camping municipal \"La Grigne\"",
+   "nomacheteur": "Mairie de LE PORGE",
+   "code_departement": [
+    "33"
+   ],
+   "descripteur_libelle": [
+    "Bâtiments modulaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123420",
+   "pourquoi": "Le camping municipal s'offre des mobil-homes standing."
+  },
+  {
+   "idweb": "26-123984",
+   "objet": "Fourniture de produits d'épicerie sélectionnés et assemblés pour constituer des repas d'urgence livrés en sac pour les besoins des services du Département du Var - 2 lots",
+   "nomacheteur": "Département du Var",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123984",
+   "pourquoi": "Le Var prépare des kits repas survie."
+  },
+  {
+   "idweb": "26-123472",
+   "objet": "Accord-cadre relatif à la préparation à la prise de parole médiatique et évènementielle (média training)",
+   "nomacheteur": "Service d'information du Gouvernement",
+   "code_departement": [
+    "75",
+    "95",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Formation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123472",
+   "pourquoi": "Le gouvernement forme ses porte-paroles à la télé."
+  },
+  {
+   "idweb": "26-123526",
+   "objet": "MAINTENANCE DU RESEAU DE CAPTEURS D’ODEURS DE L’USINE DE VALORISATION ENERGETIQUE DE SAINT-OUEN-SUR-SEINE ET INSTALLATION / MAINTENANCE DE CAPTEURS SUR D’AUTRES SITES",
+   "nomacheteur": "Syctom : Agence métropolitaine des déchets",
+   "code_departement": [
+    "75",
+    "92",
+    "93",
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Maintenance",
+    "Matériel de précision",
+    "Prestations de services",
+    "Antipollution (équipement)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123526",
+   "pourquoi": "Des capteurs reniflent l'incinérateur de Saint-Ouen."
+  }
+ ]
+}
