@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-23",
+ "total": 241,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-123925",
+   "objet": "VILLE DE DIJON - Conception, fourniture, mise en oeuvre et tir d'un spectacle pyrotechnique avec sonorisation à l'occasion de la fête nationale du 14 juillet organisé par la Ville de Dijon sur le site",
+   "nomacheteur": "Ville de Dijon",
+   "code_departement": [
+    "21"
+   ],
+   "descripteur_libelle": [
+    "Feu d'artifice",
+    "Spectacle"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123925"
+  },
+  {
+   "idweb": "26-123869",
+   "objet": "Prestations et fournitures relatives aux illuminations de Noël",
+   "nomacheteur": "VILLE DE NANTES",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Eclairage public",
+    "Matériel électronique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123869"
+  },
+  {
+   "idweb": "26-123596",
+   "objet": "Délégation de service public pour la gestion et l'exploitation des lots des plages naturelles de la Gaillarde, de San Peïre et des Pierrats",
+   "nomacheteur": "Mairie de Roquebrune sur Argens",
+   "code_departement": [
+    "83"
+   ],
+   "descripteur_libelle": [
+    "Plage",
+    "Prestation hotelière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123596"
+  },
+  {
+   "idweb": "26-123585",
+   "objet": "OP20RAU9 - LYCEE JEAN MARIE LE BRIS - DOUARNENEZ Conception, réalisation et installation d'une oeuvre d'art « 1% culturel »",
+   "nomacheteur": "Sembreizh",
+   "code_departement": [
+    "29"
+   ],
+   "descripteur_libelle": [
+    "Oeuvre d'art"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123585"
+  },
+  {
+   "idweb": "26-124382",
+   "objet": "Déconstruction de la promenade de front de mer à Vias-plage",
+   "nomacheteur": "Commune de Vias",
+   "code_departement": [
+    "34"
+   ],
+   "descripteur_libelle": [
+    "Démolition"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124382"
+  },
+  {
+   "idweb": "26-124640",
+   "objet": "Désinsectisation, dératisation, capture de nuisibles sur l'ensemble des bâtiments communaux de la ville d'Arras",
+   "nomacheteur": "Mairie Arras",
+   "code_departement": [
+    "62"
+   ],
+   "descripteur_libelle": [
+    "Dératisation, désinsectisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124640"
+  },
+  {
+   "idweb": "26-123914",
+   "objet": "Acquisition d'un bateau d'occasion à propulsion électrique destiné au transport de personnes",
+   "nomacheteur": "EPT 10 Paris Est Marne et Bois",
+   "code_departement": [
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Transport"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123914"
+  },
+  {
+   "idweb": "26-124661",
+   "objet": "Travaux de restructuration pour la réalisation d’un amphithéâtre et la création d'une salle de convivialité dans le bâtiment du Centre Ingénierie et Santé (CIS) de Mines Saint Etienne",
+   "nomacheteur": "ECOLE NAL SUP DES MINES DE ST ETIENNE",
+   "code_departement": [
+    "42"
+   ],
+   "descripteur_libelle": [
+    "Carrelage",
+    "Chauffage (travaux)",
+    "Electricité (travaux)",
+    "Isolation",
+    "Maçonnerie",
+    "Menuiserie",
+    "Mobilier",
+    "Peinture (travaux)",
+    "Plomberie (travaux)",
+    "Plâtrerie",
+    "Revêtements de sols",
+    "Serrurerie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124661"
+  },
+  {
+   "idweb": "26-124475",
+   "objet": "Reconstruction de la station d'épuration - COMMUNE D'AIGUILLON - Territoire Sud du Lot",
+   "nomacheteur": "SYNDICAT EAU47",
+   "code_departement": [
+    "47"
+   ],
+   "descripteur_libelle": [
+    "Assainissement",
+    "Station d'épuration (travaux)",
+    "Station de pompage",
+    "Station de refoulement",
+    "Ouvrage hydraulique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124475"
+  },
+  {
+   "idweb": "26-123647",
+   "objet": "La fourniture de DMS et DMI pour la cardiologie au profit de l'HNFC",
+   "nomacheteur": "HOPITAL NORD FRANCHE-COMTE",
+   "code_departement": [
+    "90"
+   ],
+   "descripteur_libelle": [
+    "Consommables médicaux",
+    "Implants",
+    "Matériel médical",
+    "Prothèses",
+    "Stimulateurs cardiaques"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123647"
+  }
+ ]
+}
