@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-24",
+ "total": 218,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-124150",
+   "objet": "CONCEPTION, FOURNITURE ET TIR A PARTIR D'UN PLAN D'EAU D'UN SPECTACLE PYROTECHNIQUE AVEC et SANS MUSIQUE POUR LES PORTS VAUBAN, GALLICE ET GOLFE JUAN ET ANIMATIONS POUR LES 60 ANS DU PORT GALLICE\n(4 l",
+   "nomacheteur": "PORT GALLICE",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124150"
+  },
+  {
+   "idweb": "26-124852",
+   "objet": "Embellissement de la Halle Saint Bonnet",
+   "nomacheteur": "Ville Bourges",
+   "code_departement": [
+    "18"
+   ],
+   "descripteur_libelle": [
+    "Electricité (travaux)",
+    "Menuiserie",
+    "Peinture (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124852"
+  },
+  {
+   "idweb": "26-124985",
+   "objet": "Travaux d'amélioration des installations thermiques du centre culturel Charles Beauchart, théâtre et médiathèque du Luxembourg 77100 MEAUX - Remplacement de 3 CTA et installation de PAC Air / Eau.",
+   "nomacheteur": "VILLE DE MEAUX",
+   "code_departement": [
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Chauffage (travaux)",
+    "Climatisation",
+    "Equipement thermique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124985"
+  },
+  {
+   "idweb": "26-124833",
+   "objet": "Travaux de VRD - Déconstruction de parking - Plage de l'Embellie",
+   "nomacheteur": "Mairie de la Tremblade",
+   "code_departement": [
+    "17"
+   ],
+   "descripteur_libelle": [
+    "Terrassement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124833"
+  },
+  {
+   "idweb": "26-124542",
+   "objet": "M-2026-02 - Valorisation de l'entrée Est de l'itinéraire Coeur de France à vélo-canal de Berry- Marseilles-lès-Aubigny",
+   "nomacheteur": "Syndicat du Canal de Berry (18)",
+   "code_departement": [
+    "18"
+   ],
+   "descripteur_libelle": [
+    "Signalétique",
+    "Mobilier urbain",
+    "Ouvrage d'art",
+    "Oeuvre d'art",
+    "Signalisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124542"
+  },
+  {
+   "idweb": "26-124550",
+   "objet": "FOURNITURE ET LIVRAISON D’ETIQUETTES ADHESIVES",
+   "nomacheteur": "31 CHU",
+   "code_departement": [
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Articles de bureau et articles scolaires",
+    "Imprimés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124550"
+  },
+  {
+   "idweb": "26-124217",
+   "objet": "Matériels de prise de vue (caméras et optiques) pour activités d'enseignement",
+   "nomacheteur": "ENS LOUIS-LUMIERE",
+   "code_departement": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Matériel photographique et cinématographique",
+    "Optique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124217"
+  },
+  {
+   "idweb": "26-124304",
+   "objet": "Fourniture de produits surgelés, à l'exception des poissons",
+   "nomacheteur": "Caisse des écoles du 19e",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Surgelés",
+    "Denrées alimentaires",
+    "Restauration collective"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124304"
+  },
+  {
+   "idweb": "26-124584",
+   "objet": "VALORISATION DES BOUES DE STATIONS D'EPURATION",
+   "nomacheteur": "Ville de Manosque",
+   "code_departement": [
+    "4"
+   ],
+   "descripteur_libelle": [
+    "Station d'épuration (exploitation)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124584"
+  },
+  {
+   "idweb": "26-124208",
+   "objet": "MAPA-2027-HEBERGEMENT-NORMANDIE",
+   "nomacheteur": "DREETS NORMANDIE",
+   "code_departement": [
+    "76",
+    "14",
+    "27",
+    "50",
+    "61"
+   ],
+   "descripteur_libelle": [
+    "Prestation hotelière"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124208"
+  }
+ ]
+}
