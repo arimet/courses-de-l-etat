@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-25",
+ "total": 24,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-124675",
+   "objet": "Travaux d'extension et de restructuration du collège \"Les 4 Arpents\" à LAGNY SUR MARNE",
+   "nomacheteur": "Département de Seine-et-Marne - Direction de l’Architecture des Bâtiments et des Collèges",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Chauffage (travaux)",
+    "Electricité (travaux)",
+    "Peinture (travaux)",
+    "Plomberie (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124675"
+  },
+  {
+   "idweb": "26-124673",
+   "objet": "Gestion informatisée des commandes, impression à la demande, assemblage, conditionnement et expédition des kits de session d’examens du TCF dans le monde entier.",
+   "nomacheteur": "FRANCE EDUCATION INTERNATIONAL",
+   "code_departement": [
+    "75",
+    "77",
+    "78",
+    "80",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Impression",
+    "Routage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124673"
+  },
+  {
+   "idweb": "26-124684",
+   "objet": "Réhabilitation du groupe scolaire et de la crèche du Braou",
+   "nomacheteur": "COMMUNE DE BIARRITZ",
+   "code_departement": [
+    "64"
+   ],
+   "descripteur_libelle": [
+    "Bâtiment",
+    "Gros oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124684"
+  },
+  {
+   "idweb": "26-124646",
+   "objet": "Acquisition de dispositifs d'alerte et location de dispositif d'alarme pour travailleur isolés PTI/DATI & services associés",
+   "nomacheteur": "Agglomération Roissy Pays de France",
+   "code_departement": [
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Alarme"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124646"
+  },
+  {
+   "idweb": "26-124666",
+   "objet": "RELANCE - Collecte, ramassage et transport des Algues Sargasses sur le littoral de la commune de Saint-François",
+   "nomacheteur": "Ville de Saint-François",
+   "code_departement": [
+    "971"
+   ],
+   "descripteur_libelle": [
+    "Dépollution",
+    "Collecte sélective"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124666"
+  },
+  {
+   "idweb": "26-124695",
+   "objet": "Prestations de désamiantage (travaux sur les biens et collecte de déchets sur la voie publique) sur le territoire de la Métropole de Lyon",
+   "nomacheteur": "Métropole de Lyon",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Amiante (désamiantage)",
+    "Amiante"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124695"
+  },
+  {
+   "idweb": "26-124694",
+   "objet": "Accompagnement stratégique, conception et réalisation de supports de communication sur les politiques publiques liées à la mobilité",
+   "nomacheteur": "Métropole de Lyon",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124694"
+  },
+  {
+   "idweb": "26-124686",
+   "objet": "service réseau dans les territoires d’outre-mer français au profit du RIE",
+   "nomacheteur": "SPM-DSAF",
+   "code_departement": [
+    "75",
+    "972",
+    "971",
+    "973",
+    "974",
+    "977",
+    "978",
+    "976"
+   ],
+   "descripteur_libelle": [
+    "Informatique (prestations de services)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124686"
+  },
+  {
+   "idweb": "26-124676",
+   "objet": "Missions de maîtrise d'oeuvre : travaux de rénovation énergétique et d'adaptation aux enjeux environnementaux dans le cadre du programme APIEE / Charonne atelier L2 et Châtillon-Bagneux atelier L13",
+   "nomacheteur": "RATP REAL ESTATE",
+   "code_departement": [
+    "75",
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre",
+    "Mission d'ordonnancement, pilotage, coordination (OPC)",
+    "Ingénierie",
+    "Etude",
+    "Bâtiment"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124676"
+  },
+  {
+   "idweb": "26-124648",
+   "objet": "Fourniture et livraison de fruits et légumes frais conventionnels et issus de l'agriculture biologique (1ère gamme) pour les établissements du GHT Béarn et Soule",
+   "nomacheteur": "Groupement Hospitalier de Territoire Béarn et Soule",
+   "code_departement": [
+    "64"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124648"
+  }
+ ]
+}
