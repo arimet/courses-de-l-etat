@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-26",
+ "total": 89,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-124821",
+   "objet": "Fourniture de contenants réutilisables floqués à l'effigie de la Foire au Jambon et des Fêtes de Bayonne avec prestations logistiques associées et location de meubles collecteurs",
+   "nomacheteur": "Commune de Bayonne",
+   "code_departement": [
+    "64"
+   ],
+   "descripteur_libelle": [
+    "Vaisselle",
+    "Verre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124821"
+  },
+  {
+   "idweb": "26-124820",
+   "objet": "Prestations de gardiennage sécurisation à l'occasion des Fêtes de Bayonne 2027 - Relance lot 5 : Gardiennage sécurisation Bâtiments et parkings",
+   "nomacheteur": "Commune de Bayonne",
+   "code_departement": [
+    "64"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124820"
+  },
+  {
+   "idweb": "26-124925",
+   "objet": "Opération Pompidou 2030",
+   "nomacheteur": "OPPIC",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Bois",
+    "Menuiserie",
+    "Revêtements de sols"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124925"
+  },
+  {
+   "idweb": "26-124937",
+   "objet": "Fourniture et pose de sanitaires publics",
+   "nomacheteur": "VILLE DE SAINT NAZAIRE",
+   "code_departement": [
+    "44"
+   ],
+   "descripteur_libelle": [
+    "Sanitaire",
+    "Mobilier urbain"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124937"
+  },
+  {
+   "idweb": "26-124848",
+   "objet": "FOURNITURE ET LIVRAISON D'UN TRACTEUR DE DENEIGEMENT",
+   "nomacheteur": "Commune de Beaufort",
+   "code_departement": [
+    "73"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (acquisition)",
+    "Déneigement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124848"
+  },
+  {
+   "idweb": "26-124843",
+   "objet": "Fourniture de produits d'hygiène et de soins de la personne Produits de soins à usage unique",
+   "nomacheteur": "Groupement Hospitalier de Territoire 79 - CH NIORT",
+   "code_departement": [
+    "79"
+   ],
+   "descripteur_libelle": [
+    "Hygiène (articles)",
+    "Articles à usage unique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124843"
+  },
+  {
+   "idweb": "26-124899",
+   "objet": "DRAPAGES HABILLAGES ET PROTECTIONS STERILES (66 lots)",
+   "nomacheteur": "Groupe Hospitalier Bretagne Sud",
+   "code_departement": [
+    "56"
+   ],
+   "descripteur_libelle": [
+    "Produits pharmaceutiques"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124899"
+  },
+  {
+   "idweb": "26-124986",
+   "objet": "26DICOM02",
+   "nomacheteur": "Agence nationale de l'habitat",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Publicité, Communication"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124986"
+  },
+  {
+   "idweb": "26-124815",
+   "objet": "Fourniture et rétrofit de bancs pédagogiques frigorifiques",
+   "nomacheteur": "ENSM.",
+   "code_departement": [
+    "76",
+    "35",
+    "44",
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124815"
+  },
+  {
+   "idweb": "26-125022",
+   "objet": "FOURNITURE DE PANNEAUX DE SIGNALISATION ROUTIERE VERTICALE SUR LE TERRITOIRE \nDE LA COMMUNE DE BOISSY-SAINT-LEGER",
+   "nomacheteur": "Mairie Boissy Saint Léger",
+   "code_departement": [
+    "94",
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Panneaux",
+    "Signalisation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125022"
+  }
+ ]
+}
