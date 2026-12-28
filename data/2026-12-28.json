@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-28",
+ "total": 34,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-125108",
+   "objet": "DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3",
+   "nomacheteur": "SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Logiciel",
+    "Informatique (prestations de services)",
+    "Digue",
+    "Surveillance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125108"
+  },
+  {
+   "idweb": "26-125322",
+   "objet": "Rénovation énergétique école Primaire François Arago - Rue Des Nouvelles écoles - Le Soler",
+   "nomacheteur": "Mairie Du Soler",
+   "code_departement": [
+    "66"
+   ],
+   "descripteur_libelle": [
+    "Climatisation",
+    "Ventilation",
+    "Chauffage (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125322"
+  },
+  {
+   "idweb": "26-125269",
+   "objet": "Fourniture d'équipements de sécurité en matière plastique pour les routes départementales de la Haute-Saône. Programme 2027-2030",
+   "nomacheteur": "Département de la Haute-Saône",
+   "code_departement": [
+    "70"
+   ],
+   "descripteur_libelle": [
+    "Plastique",
+    "Voirie",
+    "Matériel de sécurité"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125269"
+  },
+  {
+   "idweb": "26-125271",
+   "objet": "Travaux de chaudronnerie et d'assemblage de structures métalliques",
+   "nomacheteur": "Grand Port Maritime De Marseille",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Chaudronnerie",
+    "Mécanique",
+    "Métallerie",
+    "Ouvrage métallique"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125271"
+  },
+  {
+   "idweb": "26-125082",
+   "objet": "AMO multitechnique pour l'hôtel de police d'Amiens",
+   "nomacheteur": "SGAMI NORD",
+   "code_departement": [
+    "59",
+    "80",
+    "62",
+    "2",
+    "60"
+   ],
+   "descripteur_libelle": [
+    "Assistance à maîtrise d'ouvrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125082"
+  },
+  {
+   "idweb": "26-125255",
+   "objet": "LANDRECIES - Opération « Bâtiment industriel, rue de Mormal » - Mission de maîtrise d’œuvre pour des travaux de désamiantage, déconstruction et traitement des sources concentrées de pollution.",
+   "nomacheteur": "EPF DE HAUTS DE FRANCE",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Amiante (désamiantage)",
+    "Démolition",
+    "Dépollution",
+    "Maîtrise d'oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125255"
+  },
+  {
+   "idweb": "26-125315",
+   "objet": "Travaux de réhabilitation de l'ancienne AUBERGE DE MIGNERETTE 2 rue de la mairie 45490 MIGNERETTE (OP220)",
+   "nomacheteur": "ETABLISSEMENT PUBLIC FONCIER LOCAL INTERDEPARTEMENTAL FONCIER CŒUR DE FRANCE",
+   "code_departement": [
+    "45"
+   ],
+   "descripteur_libelle": [
+    "Gros oeuvre",
+    "Menuiserie",
+    "Cuisine (équipement)",
+    "Electricité (travaux)",
+    "Plomberie (travaux)",
+    "Signalétique",
+    "Revêtements de sols",
+    "Revêtements muraux"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125315"
+  },
+  {
+   "idweb": "26-125077",
+   "objet": "FOURNITURE ET LIVRAISON D'UN AUTOBUS NEUF-.",
+   "nomacheteur": "COMMUNAUTÉ DE COMMUNES MOSELLE ET MADON",
+   "code_departement": [
+    "54"
+   ],
+   "descripteur_libelle": [
+    "Pièces détachées"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125077"
+  },
+  {
+   "idweb": "26-125287",
+   "objet": "Transport et valorisation des déchets de plâtre issus de déchèteries de Trifyl",
+   "nomacheteur": "Trifyl",
+   "code_departement": [
+    "81",
+    "34",
+    "31"
+   ],
+   "descripteur_libelle": [
+    "Transport",
+    "Déchets non ménagers (prestations)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125287"
+  },
+  {
+   "idweb": "26-125250",
+   "objet": "Création d'une piste cyclable route d'Orsay à Marcoussis",
+   "nomacheteur": "Communauté Paris-Saclay",
+   "code_departement": [
+    "91"
+   ],
+   "descripteur_libelle": [
+    "Génie civil"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125250"
+  }
+ ]
+}
