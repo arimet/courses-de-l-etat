@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-29",
+ "total": 100,
+ "model": null,
+ "top": [
+  {
+   "idweb": "26-125183",
+   "objet": "Fourniture de jeux/jouets",
+   "nomacheteur": "Ville de Clamart",
+   "code_departement": [
+    "92"
+   ],
+   "descripteur_libelle": [
+    "Jeux, jouets"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125183"
+  },
+  {
+   "idweb": "26-125562",
+   "objet": "Location, installation et retrait de plateformes échafaudage à l'occasion de la Fête du Lac d'Annecy",
+   "nomacheteur": "Ville d'Annecy",
+   "code_departement": [
+    "74"
+   ],
+   "descripteur_libelle": [
+    "Location (matériels)",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125562"
+  },
+  {
+   "idweb": "26-125570",
+   "objet": "Renovation Du Theatre Jacques Coeur",
+   "nomacheteur": "Ville Bourges",
+   "code_departement": [
+    "18"
+   ],
+   "descripteur_libelle": [
+    "Bâtiment"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125570"
+  },
+  {
+   "idweb": "26-125494",
+   "objet": "TRAVAUX D'EXTENSION, DE MODERNISATION ET D'ENTRETIEN DES INSTALLATIONS D'ECLAIRAGE PUBLIC, D'ILLUMINATIONS ET DE SIGNALISATION LUMINEUSE TRICOLORE",
+   "nomacheteur": "Commune de  Noisy-Le-Roi",
+   "code_departement": [
+    "78"
+   ],
+   "descripteur_libelle": [
+    "Eclairage public",
+    "Illumination",
+    "Signalisation",
+    "Electricité (travaux)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125494"
+  },
+  {
+   "idweb": "26-125420",
+   "objet": "Campagnes photographiques des oeuvres d'art des collections du Musée des Beaux-Arts de Lyon",
+   "nomacheteur": "Ville de Lyon",
+   "code_departement": [
+    "69"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125420"
+  },
+  {
+   "idweb": "26-125470",
+   "objet": "Marché Public de maîtrise d'oeuvre - Réhabilitation et extension de la salle des fêtes de SARS ET ROSIERES",
+   "nomacheteur": "MAIRIE DE SARS ET ROSIERES",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Maîtrise d'oeuvre",
+    "Bâtiment"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125470"
+  },
+  {
+   "idweb": "26-125194",
+   "objet": "Contrôles réglementaires des équipements, installations techniques et dispositifs de sécurité du GHU AP-HP Paris-Saclay",
+   "nomacheteur": "ASSISTANCE PUBLIQUE HOPITAUX DE PARIS",
+   "code_departement": [
+    "62",
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Ascenseur",
+    "Chauffage (exploitation, entretien)",
+    "Contrôle technique",
+    "Détection incendie",
+    "Maintenance",
+    "Matériel électrique",
+    "Sécurité incendie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125194"
+  },
+  {
+   "idweb": "26-125121",
+   "objet": "Rénovation énergétique du siège administratif de Carcassonne Agglo",
+   "nomacheteur": "CARCASSONNE AGGLO",
+   "code_departement": [
+    "11"
+   ],
+   "descripteur_libelle": [
+    "Menuiserie",
+    "Gros oeuvre",
+    "Isolation",
+    "Etanchéité",
+    "Plâtrerie"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125121"
+  },
+  {
+   "idweb": "26-125514",
+   "objet": "AMENAGEMENT DE LA PLACE DU PORTAIL",
+   "nomacheteur": "Commune de Saint Chély d'Apcher",
+   "code_departement": [
+    "48"
+   ],
+   "descripteur_libelle": [
+    "Voirie et réseaux divers",
+    "Amiante (désamiantage)",
+    "Démolition",
+    "Gros oeuvre"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125514"
+  },
+  {
+   "idweb": "26-125508",
+   "objet": "Collecte des déchets ménagers et assimilés",
+   "nomacheteur": "Communauté de communes du Pays de Bray (60)",
+   "code_departement": [
+    "60",
+    "80",
+    "76",
+    "95"
+   ],
+   "descripteur_libelle": [
+    "Collecte sélective"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125508"
+  }
+ ]
+}
