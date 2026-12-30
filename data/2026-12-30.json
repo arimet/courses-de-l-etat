@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-30",
+ "total": 103,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-125827",
+   "objet": "Acquisition De Pontons Mobiles Modulaires Destines Au Tirs De Feux D Artifice En Mer",
+   "nomacheteur": "Mairie de La Grande Motte",
+   "code_departement": [
+    "34"
+   ],
+   "descripteur_libelle": [
+    "Equipements spécialisés",
+    "Transport"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125827",
+   "pourquoi": "Des pontons pour que les feux dansent sur l'eau."
+  },
+  {
+   "idweb": "26-125290",
+   "objet": "FOURNITURE ET INSTALLATION D'UN DISPOSITIF D'OMBRAGE SAISONNIER SUR LA PLACE DE JAUDE",
+   "nomacheteur": "VILLE DE CLERMONT-FERRAND",
+   "code_departement": [
+    "63"
+   ],
+   "descripteur_libelle": [
+    "Mobilier urbain"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125290",
+   "pourquoi": "Un parapluie géant pour la place de Jaude."
+  },
+  {
+   "idweb": "26-125226",
+   "objet": "REMPLACEMENT DU CABLE DE LA TELECABINE DES PELERINS",
+   "nomacheteur": "COMMUNE LES ANGLES",
+   "code_departement": [
+    "66"
+   ],
+   "descripteur_libelle": [
+    "Télécabines, télésièges, téléskis"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125226",
+   "pourquoi": "Le câble des pèlerins change, la foi reste."
+  },
+  {
+   "idweb": "26-125320",
+   "objet": "REALISATION DE PRESTATIONS DIVERSES DE FOURNITURES D'EQUIPEMENTS DE DEFENSES (LOT 1) ET DE PRESTATIONS SUBAQUATIQUES (LOT 2) DANS LA CIRCONSCRIPTION DU GPMM",
+   "nomacheteur": "GRAND PORT MARITIME DE MARSEILLE",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125320",
+   "pourquoi": "Des plongeurs et des pare-battages pour le grand port."
+  },
+  {
+   "idweb": "26-125480",
+   "objet": "Réservation de berceaux au bénéfice des ressortissants de l'action sociale des armées résidents ou non résidents du secteur géographique déterminé",
+   "nomacheteur": "Institution de Gestion Sociale des Armées - IGESA",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125480",
+   "pourquoi": "L'armée réserve des berceaux, pas pour les bébés."
+  },
+  {
+   "idweb": "26-125330",
+   "objet": "Prestations de formations des personnels des services de sauvetage et de lutte contre l'incendie des aéronefs (RFFS) et des services de prévention du risque animalier (SPRA) des aéroports de Corse",
+   "nomacheteur": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "code_departement": [
+    "20B",
+    "20A"
+   ],
+   "descripteur_libelle": [
+    "Formation"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125330",
+   "pourquoi": "Former les aéroports à faire fuir les oiseaux."
+  },
+  {
+   "idweb": "26-125646",
+   "objet": "Marché de travaux pour la Construction d'un refuge chien et chat / Serrurerie",
+   "nomacheteur": "SIVOM des Rives de l'AA et de la Colme",
+   "code_departement": [
+    "59"
+   ],
+   "descripteur_libelle": [
+    "Serrurerie",
+    "Bâtiment"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125646",
+   "pourquoi": "Un refuge chiens-chats avec serrurerie intégrée."
+  },
+  {
+   "idweb": "26-125448",
+   "objet": "Fourniture de trois patrouilleurs neufs  pour le SDIS de Saône-et-Loire",
+   "nomacheteur": "Service départemental d'incendie et de secours de Saône-et-Loire (SDIS 71)",
+   "code_departement": [
+    "71"
+   ],
+   "descripteur_libelle": [
+    "Matériel de secours et d'incendie",
+    "Véhicules (acquisition)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125448",
+   "pourquoi": "Trois bateaux-pompiers pour la Saône-et-Loire."
+  },
+  {
+   "idweb": "26-125360",
+   "objet": "Vêtements de représentation destinés au personnel de la Ville de Marseille (2 lots)",
+   "nomacheteur": "Ville de Marseille",
+   "code_departement": [
+    "13"
+   ],
+   "descripteur_libelle": [
+    "Habillement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125360",
+   "pourquoi": "Marseille habille ses agents pour la parade."
+  },
+  {
+   "idweb": "26-125825",
+   "objet": "Location longue durée de deux véhicules frigorifiques destinés au service de portage de repas à domicile du Ccas de Cahors",
+   "nomacheteur": "Ccas De Cahors",
+   "code_departement": [
+    "46"
+   ],
+   "descripteur_libelle": [
+    "Véhicules (location)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125825",
+   "pourquoi": "Deux camions glacés pour les repas sur roues."
+  }
+ ]
+}
