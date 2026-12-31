@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-31",
+ "total": 93,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "top": [
+  {
+   "idweb": "26-125787",
+   "objet": "Transport par voie maritime des déchets collectés sur l'île Sainte-Marguerite",
+   "nomacheteur": "Syndicat Mixte d'Elimination des Déchets - SMED (06)",
+   "code_departement": [
+    "6"
+   ],
+   "descripteur_libelle": [
+    "Ordures ménagères (prestations)"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125787",
+   "pourquoi": "Les ordures prennent le large."
+  },
+  {
+   "idweb": "26-125671",
+   "objet": "Fourniture de pain et de viennoiseries à l’EHPAD Fougerolles (Epinac)",
+   "nomacheteur": "CENTRE HOSPITALIER WILLIAM MOREY",
+   "code_departement": [
+    "71"
+   ],
+   "descripteur_libelle": [
+    "Denrées alimentaires"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125671",
+   "pourquoi": "Viennoiseries servies à l'EHPAD."
+  },
+  {
+   "idweb": "26-125750",
+   "objet": "Fourniture de matériel pédagogique et animation d'ateliers d'initiation aux échecs dans les écoles, le collège et l'Etablissement Régional d'Education Adapté (EREA) de la ville de\nBonneuil-sur-M",
+   "nomacheteur": "Mairie de Bonneuil sur Marne",
+   "code_departement": [
+    "94"
+   ],
+   "descripteur_libelle": [
+    "Jeux, jouets"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125750",
+   "pourquoi": "Échec et mat à la récré."
+  },
+  {
+   "idweb": "26-125929",
+   "objet": "Prestations de préparation, nettoyage et désinfection de la bâche de lutte du gymnase Micheline Ostermeyer de la Ville de Mitry-Mory",
+   "nomacheteur": "Ville de Mitry-Mory",
+   "code_departement": [
+    "77"
+   ],
+   "descripteur_libelle": [
+    "Nettoyage de locaux",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125929",
+   "pourquoi": "Tapis de lutte : zéro microbe."
+  },
+  {
+   "idweb": "26-125650",
+   "objet": "Prestations de veille de nuit pour le pôle hébergement - Logement du CCAS de la ville d'Auxerre",
+   "nomacheteur": "Centre communal d'action sociale",
+   "code_departement": [
+    "89"
+   ],
+   "descripteur_libelle": [
+    "Gardiennage",
+    "Surveillance"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125650",
+   "pourquoi": "Une veille pour les sans-toit."
+  },
+  {
+   "idweb": "26-125655",
+   "objet": "Traitement des sulfures d'hydrogène dans le réseau d'assainissement de la Métropole du Grand Nancy-.",
+   "nomacheteur": "Métropole du Grand Nancy",
+   "code_departement": [
+    "54"
+   ],
+   "descripteur_libelle": [
+    "Assainissement"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125655",
+   "pourquoi": "Traque au sulfure dans les égouts."
+  },
+  {
+   "idweb": "26-125992",
+   "objet": "Fourniture et la pose d’un écran brise-vue en bois destiné à rétablir la continuité écologique du passage à faune d’Agnetz 60, reliant les deux parties de la forêt de Hez-Froimont séparées par la RN31",
+   "nomacheteur": "DIR Nord",
+   "code_departement": [
+    "60",
+    "59",
+    "62",
+    "2",
+    "8",
+    "80",
+    "51"
+   ],
+   "descripteur_libelle": [
+    "Clôture"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125992",
+   "pourquoi": "Brise-vue bois pour chevreuils timides."
+  },
+  {
+   "idweb": "26-125630",
+   "objet": "Pose d’un barrage déviant anti-sargasses,  Site de l’Anse du Puits au Souffleur — La Désirade",
+   "nomacheteur": "Commune de La Désirade",
+   "code_departement": [
+    "971"
+   ],
+   "descripteur_libelle": [
+    "Barrage"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125630",
+   "pourquoi": "Barrage anti-algues à La Désirade."
+  },
+  {
+   "idweb": "26-125757",
+   "objet": "Étude LUDOPATHO – Régulation de l’offre de jeux d’argent en ligne et stratégies d’influence des opérateurs en Europe",
+   "nomacheteur": "GIP OFDT",
+   "code_departement": [
+    "75"
+   ],
+   "descripteur_libelle": [
+    "Etude"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125757",
+   "pourquoi": "LUDOPATHO : décrypter l'addiction au jeu."
+  },
+  {
+   "idweb": "26-125567",
+   "objet": "Mise à disposition avec pilote d'un hélicoptère de renseignements, de coordination aérienne pour la lutte contre les feux de forêts pour le SDIS 34",
+   "nomacheteur": "SDIS 34",
+   "code_departement": [
+    "34"
+   ],
+   "descripteur_libelle": [
+    "Aéronautique",
+    "Prestations de services"
+   ],
+   "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125567",
+   "pourquoi": "Hélico pilote pour guetter le feu."
+  }
+ ]
+}
